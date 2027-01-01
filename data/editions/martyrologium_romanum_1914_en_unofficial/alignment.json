@@ -7309,9 +7309,9 @@
    "method": "same-day",
    "score": 1.97
   },
-  "mr:0921-eusebius-gazae-et-socii": {
-   "method": "same-day",
-   "score": 1.79
+  "mr:0921-eusebius": {
+   "method": "override",
+   "score": null
   },
   "mr:0921-isacius": {
    "method": "same-day",
