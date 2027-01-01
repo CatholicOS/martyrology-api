@@ -135,7 +135,7 @@
   "elogia": {
    "mr:0110-nicanor": "IN Cypro beati Nicanôris diaconi de septem primis; qui gratia fidei & virtute admirandus, gloriosissimè coronatus est.",
    "mr:0110-agathon-papa": "Romæ sancti Agathônis Papę, qui sanctitate & doctrina conspicuus quieuit in pace.",
-   "mr:0110-ioannes-bonus": "Mediolani sancti Ioannis Boni Episcopi & confessoris.",
+   "mr:0110-ioannes-bonus-mediolani": "Mediolani sancti Ioannis Boni Episcopi & confessoris.",
    "mr:0110-paulus-thebaidis": "In Thebaide natalis beati Pauli primi eremitę, qui à sextodecimo ętatis suę anno vsque ad centesimumdecimumtertium solus in eremo permansit: cuius animam inter Apostolorum & Prophetarum choros ad cœlum ferri ab Angelis S. Antonius vidit. Eius autem dies festus decimooctauo Kalendas Februarij celebratur.",
    "mr:0110-marcianus-constantinopoli": "Constantinopoli S. Marciani presbyteri."
   },
@@ -192,7 +192,7 @@
  "14": {
   "titulus": "Decimonono Kal. Februarij Luna.",
   "elogia": {
-   "mr:0114-felix-nolae": "NOLAE in Campania natalis S. Felicis presbyteri, qui (vt sanctus Paulinus Episcopus scribit) cùm a persecutoribus post tormenta in carcerem mitteretur, & cochleis ac testulis vinctus superpositus iaceret, nocte ab Angelo solutus atque eductus fuit: postmodum vero cessante persecutione, cùm vitæ exemplo ac doctrina multos ad fidem Christi conuertisset, clarus miramiraculis in pace quieuit.",
+   "mr:0114-felix-nolae-presbyter": "NOLAE in Campania natalis S. Felicis presbyteri, qui (vt sanctus Paulinus Episcopus scribit) cùm a persecutoribus post tormenta in carcerem mitteretur, & cochleis ac testulis vinctus superpositus iaceret, nocte ab Angelo solutus atque eductus fuit: postmodum vero cessante persecutione, cùm vitæ exemplo ac doctrina multos ad fidem Christi conuertisset, clarus miramiraculis in pace quieuit.",
    "mr:0114-malachias-propheta": "In Iudæa sancti Malachîæ Prophetæ.",
    "mr:0114-triginta-octo-monachi-montis-sina": "In monte Sina sanctorum trigintaocto Monachorum, a Sarracênis ob Christi fidem interfectorum.",
    "mr:0114-monachi-raithi": "In Aegypto in Raithi regione sanctorum quadragintatrium Monachorum, qui pro Christiana religione a Blemmijs occisi sunt.",
