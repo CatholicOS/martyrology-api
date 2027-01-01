@@ -413,7 +413,7 @@
    "method": "same-day",
    "score": 1.77
   },
-  "mr:0114-felix-nolae": {
+  "mr:0114-felix-nolae-presbyter": {
    "method": "same-day",
    "score": 1.7
   },
@@ -1305,7 +1305,7 @@
    "method": "same-day",
    "score": 1.74
   },
-  "mr:0216-elias-et-socii": {
+  "mr:0216-elias-caesareae-et-socii": {
    "method": "same-day",
    "score": 2.3
   },
@@ -1885,7 +1885,7 @@
    "method": "same-day",
    "score": 1.9
   },
-  "mr:0313-macedonius-et-socii": {
+  "mr:0313-macedonius-nicomediae-et-socii": {
    "method": "same-day",
    "score": 3.57
   },
@@ -2201,7 +2201,7 @@
    "method": "same-day",
    "score": 0.57
   },
-  "mr:0325-quirinus-romae": {
+  "mr:0325-quirinus-romae-pontiani": {
    "method": "same-day",
    "score": 1.98
   },
@@ -2761,7 +2761,7 @@
    "method": "same-day",
    "score": 2.91
   },
-  "mr:0417-elias-et-socii": {
+  "mr:0417-elias-cordubae-et-socii": {
    "method": "same-day",
    "score": 2.35
   },
@@ -3053,7 +3053,7 @@
    "method": "same-day",
    "score": 1.71
   },
-  "mr:0428-eusebius-et-socii": {
+  "mr:0428-eusebius-nicomediae-et-socii": {
    "method": "same-day",
    "score": 2.98
   },
@@ -3549,7 +3549,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0515-petrus-et-socii": {
+  "mr:0515-petrus-lampsaci-et-socii": {
    "method": "same-day",
    "score": 3.51
   },
@@ -4233,7 +4233,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0607-petrus-et-socii": {
+  "mr:0607-petrus-cordubae-et-socii": {
    "method": "same-day",
    "score": 3.02
   },
@@ -6161,7 +6161,7 @@
    "method": "same-day",
    "score": 2.93
   },
-  "mr:0817-straton-et-socii": {
+  "mr:0817-straton-nicomediae-et-socii": {
    "method": "override",
    "score": null
   },
@@ -6189,7 +6189,7 @@
    "method": "same-day",
    "score": 1.63
   },
-  "mr:0819-andreas-et-socii": {
+  "mr:0819-andreas-ciliciae-et-socii": {
    "method": "same-day",
    "score": 2.33
   },
@@ -6333,7 +6333,7 @@
    "method": "same-day",
    "score": 1.85
   },
-  "mr:0823-claudius-et-socii": {
+  "mr:0823-claudius-aegearum-et-socii": {
    "method": "same-day",
    "score": 2.57
   },
@@ -6397,7 +6397,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0825-eusebius-et-socii": {
+  "mr:0825-eusebius-romae-et-socii": {
    "method": "same-day",
    "score": 1.63
   },
@@ -7013,7 +7013,7 @@
    "method": "same-day",
    "score": 1.96
   },
-  "mr:0912-macedonius-et-socii": {
+  "mr:0912-macedonius-meri-et-socii": {
    "method": "override",
    "score": null
   },
@@ -7309,7 +7309,7 @@
    "method": "same-day",
    "score": 1.97
   },
-  "mr:0921-eusebius-et-socii": {
+  "mr:0921-eusebius-gazae-et-socii": {
    "method": "same-day",
    "score": 1.79
   },
@@ -7369,7 +7369,7 @@
    "method": "same-day",
    "score": 1.51
   },
-  "mr:0923-andreas-et-socii": {
+  "mr:0923-andreas-africae-et-socii": {
    "method": "same-day",
    "score": 3.02
   },
@@ -7965,7 +7965,7 @@
    "method": "override",
    "score": null
   },
-  "mr:1013-faustus-et-socii": {
+  "mr:1013-faustus-cordubae-et-socii": {
    "method": "same-day",
    "score": 2.46
   },
@@ -8461,7 +8461,7 @@
    "method": "same-day",
    "score": 1.98
   },
-  "mr:1030-claudius-et-socii": {
+  "mr:1030-claudius-legionis-et-socii": {
    "method": "same-day",
    "score": 2.95
   },
@@ -8997,7 +8997,7 @@
    "method": "same-day",
    "score": 1.77
   },
-  "mr:1115-felix-nolae": {
+  "mr:1115-felix-nolae-episcopus": {
    "method": "same-day",
    "score": 2.22
   },
@@ -9241,7 +9241,7 @@
    "method": "override",
    "score": null
   },
-  "mr:1123-ioannes-bonus": {
+  "mr:1123-ioannes-bonus-mantuae": {
    "method": "coined-deprecated",
    "score": null
   },
@@ -10225,7 +10225,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0110-ioannes-bonus": {
+  "mr:0110-ioannes-bonus-mediolani": {
    "method": "override",
    "score": null
   },

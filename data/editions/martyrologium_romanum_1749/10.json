@@ -189,7 +189,7 @@
   "elogia": {
    "mr:1013-eduardus-confessor": "Sancti Eduardi, Regis Anglorum et Confessoris, qui Nonis Januarii obdormivit in Domino, sed hac die, ob Translationem corporis ejus, potissimum colitur.",
    "mr:1013-carpus": "Apud Troadem, Asiae minoris urbem, natalis sancti Carpi, qui fuit discipulus beati Pauli Apostoli.",
-   "mr:1013-faustus-et-socii": "Cordubae, in Hispania, item natalis sanctorum Martyrum Fausti, Januarii et Martialis; qui, primo equulei poena cruciati, deinde, superciliis rasis, dentibus evulsis, auribus quoque et naribus praecisis, ignis passione martyrium consummarunt.",
+   "mr:1013-faustus-cordubae-et-socii": "Cordubae, in Hispania, item natalis sanctorum Martyrum Fausti, Januarii et Martialis; qui, primo equulei poena cruciati, deinde, superciliis rasis, dentibus evulsis, auribus quoque et naribus praecisis, ignis passione martyrium consummarunt.",
    "mr:1013-florentius-thessalonicensis": "Thessalonicae sancti Florentii Martyris, qui, post varia tormenta, igne combustus est.",
    "mr:1013-colmannus": "Apud Stokeraviam, in Austria, sancti Colmanni Martyris.",
    "mr:1013-theophilus-antiochenus": "Antiochiae sancti Theophili Episcopi, qui, sextus post beatum Petrum Apostolum, ejusdem Ecclesiae Pontificatum tenuit.",
@@ -348,7 +348,7 @@
    "mr:1023-verus": "Apud Salernum sancti Veri Episcopi.",
    "mr:1023-domitius": "In territorio Ambianensi sancti Domitii Presbyteri.",
    "mr:1023-benedictus-pictavorum": "In pago Pictaviensi sancti Benedicti Confessoris.",
-   "mr:1023-ioannes-bonus": "Mantuae Beati Joannis Boni, ex Eremitarum sancti Augustini Ordine, Confessoris; cujus praeclaram vitam sanctus Antoninus conscripsit."
+   "mr:1023-ioannes-bonus-mantuae": "Mantuae Beati Joannis Boni, ex Eremitarum sancti Augustini Ordine, Confessoris; cujus praeclaram vitam sanctus Antoninus conscripsit."
   },
   "conclusio": "Et alibi aliorum plurimorum sanctorum Martyrum et Confessorum, atque sanctarum Virginum. R. Deo gratias."
  },
@@ -447,7 +447,7 @@
    "mr:1030-martyres-alexandriae": "Alexandriae sanctorum tredecim Martyrum, qui, cum sanctis Juliano, Euno et Macario, passi sunt sub Decio Imperatore.",
    "mr:1030-saturninus": "Carali, in Sardinia, sancti Saturnini Martyris, qui, in persecutione Diocletiani, sub Barbaro Praeside, capite truncatus est.",
    "mr:1030-maximus-apameae": "Apameae, in Phrygia, sancti Maximi Martyris, sub eodem Diocletiano.",
-   "mr:1030-claudius-et-socii": "Legione, in Hispania, sanctorum Martyrum Claudii, Luperci et Victorii, filiorum sancti Marcelli Centurionis; qui, in persecutione Diocletiani et Maximiani, sub Diogeniano Praeside, jussi sunt decollari.",
+   "mr:1030-claudius-legionis-et-socii": "Legione, in Hispania, sanctorum Martyrum Claudii, Luperci et Victorii, filiorum sancti Marcelli Centurionis; qui, in persecutione Diocletiani et Maximiani, sub Diogeniano Praeside, jussi sunt decollari.",
    "mr:1030-lucanus": "Lutetiae Parisiorum sancti Lucani Martyris.",
    "mr:1030-eutropia-alexandriae": "Alexandriae sanctae Eutropiae Martyris, quae, Martyres visitans, apprehensa est, et, cum illis saevissime cruciata, reddidit spiritum.",
    "mr:1030-serapion-antiochenus": "Antiochiae sancti Serapionis Episcopi, eruditione clarissimi.",

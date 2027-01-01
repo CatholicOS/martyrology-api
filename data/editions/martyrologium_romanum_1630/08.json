@@ -226,7 +226,7 @@
    "mr:0817-liberatus-et-socii": "Carthagine in Africa sanctorum martyrum Liberâti abbatis, Bonifacij diaconi, Serui & Rustici subdiaconorum, Rogâti & Septimi monachorum, & Maximi pueri, qui in persecutione Vuandalica sub Hunnerico Rege pro confessione Catholicæ fidei, & vnici baptismatis defensione varijs & inauditis supplicijs exagitati, demum super ligna, quibus concremandi erant, clauis confixi, cum ignis sæpius accensus fuisset, ac diuinitus semper extinctus, eius iussu remôrum vectibus percussi, & comminûtis cerebris enecâti, speciôsum cursum certaminis sui, coronâte Domino, perfecerunt.",
    "mr:0817-mamas-caesareae": "Cæsarêæ in Cappadocia natalis S. Mamantis martyris, qui a pueritia ad senectutem vsque longum martyriũ duxit, & tandem imperante Aureliano, sub Alexandro Præside illud feliciter consummauit: quem sancti Patres Basilius & Gregorius Nazianzenus summis laudibus celebrarunt.",
    "mr:0817-myron-cyzici": "In Achaia sancti Myrônis presbyteri & martyris, qui sub Decio Imperatore & Antipatre Præside post multa tormenta Cyzici capite trũcatus est.",
-   "mr:0817-straton-et-socii": "Nicomediæ sanctorum martyrum Stratônis, Philippi, & Eutychiani, qui damnati ad bestias, & nihil læsi, per ignem martyrium consummarunt.",
+   "mr:0817-straton-nicomediae-et-socii": "Nicomediæ sanctorum martyrum Stratônis, Philippi, & Eutychiani, qui damnati ad bestias, & nihil læsi, per ignem martyrium consummarunt.",
    "mr:0817-paulus-et-iuliana": "Ptolemaïde in Palæstina sanctorum martyrum Pauli, & Iuliânę sororis eius, qui sub Valeriano passi sunt.",
    "mr:0817-anastasius": "Interamnæ sancti Anastasij Episcopi & confessoris."
   },
@@ -249,7 +249,7 @@
   "titulus": "Quartodecimo kalen. Septemb. Luna.",
   "elogia": {
    "mr:0819-iulius": "ROMAE sancti Iulij Senatoris & martyris, qui Vitellio Iudici traditus, & ab eo in carcerem trusus, iubente Commodo Imperatore tamdiu fustibus cęsus est, donec emitteret spiritũ: cuius corpus in cœmeterio Calepodij via Aurelia sepultum fuit.",
-   "mr:0819-andreas-et-socii": "In Cilicia natalis sancti Andrêæ tribuni, & sociorum militum, qui victoria de Persis diuinitus adepta, ad fidem Christi conuersi, & hoc nomine accusati, sub Maximiano Imperatore in angustijs Tauri mõtis ab exercitu Seleuci Pręsidis trucidati sunt.",
+   "mr:0819-andreas-ciliciae-et-socii": "In Cilicia natalis sancti Andrêæ tribuni, & sociorum militum, qui victoria de Persis diuinitus adepta, ad fidem Christi conuersi, & hoc nomine accusati, sub Maximiano Imperatore in angustijs Tauri mõtis ab exercitu Seleuci Pręsidis trucidati sunt.",
    "mr:0819-timotheus-gazae": "In Palæstina sancti Timothęi martyris, qui in persecutione Diocletiani sub Vrbano Præside, post multa superata supplicia, lento igne combustus est.",
    "mr:0819-thecla-et-agapius": "Passi sunt etiam ibidem Thecla & Agapius: illa feris exposita, earum dentibus laniâta transiuit ad Sponsum: Agapius vero plurima tormenta perpessus, ad maiora certamina fuit dilatus.",
    "mr:0819-magnus-fabrateriae": "Anagnię sancti Magni Episcopi & martyris, qui in persecutione Decij necatus est.",
@@ -313,7 +313,7 @@
   "elogia": {
    "mr:0823-restitutus-et-socii": "ANTIOCHIAE natalis sanctorũ martyrum Restitûti, Donati, Valeriani, & Fructuôsæ, cũ alijs duodecim, qui præclarissimo confessionis honore coronati sunt.",
    "mr:0823-cyriacus-et-archelaus": "Apud Ostia Tiberîna sanctorũ martyrum Quiriâci Episcopi, Maximi presbyteri, Archelaî diaconi, & sociorum, qui sub Vlpiâno Præfecto tempore Alexandri passi sunt.",
-   "mr:0823-claudius-et-socii": "Aegææ in Cilicia sanctorum martyrum Claudij, Alterij, & Neônis fratrum, qui Christianæ religionis a nouercâ accusati, sub Diocletiano Imperatore & Lysia Præside post acerba tormenta cruci affixi, victores cum Christo triumpharunt. Passę sunt post eos Donuîna & Theonilla.",
+   "mr:0823-claudius-aegearum-et-socii": "Aegææ in Cilicia sanctorum martyrum Claudij, Alterij, & Neônis fratrum, qui Christianæ religionis a nouercâ accusati, sub Diocletiano Imperatore & Lysia Præside post acerba tormenta cruci affixi, victores cum Christo triumpharunt. Passę sunt post eos Donuîna & Theonilla.",
    "mr:0823-timotheus-et-apollinaris": "Rhemis in Gallia natalis sanctorum Timothêi & Apollinâris, qui ibidem consummato martyrio cęlestia regna meruerunt.",
    "mr:0823-minervus-et-socii": "Lugdûni sanctorum martyrum Minerui, & Eleazâri cum filijs octo.",
    "mr:0823-luppus-novarum": "Item sancti Luppi martyris, qui ex seruili conditione, Christi libertate donatus, martyrij quoque corona dignatus est.",
@@ -345,7 +345,7 @@
   "elogia": {
    "mr:0825-bartholomaeus-apostolus": "SANCTI Bartholomæi Apostoli, qui in India Christi Euangelium prędicauit: inde in Maiorem Armeniam profectus, cum ibi plurimos ad fidem conuertisset, viuus a barbaris decoriatus est, atque Astyăgis Regis iussu capitis decollatione martyrium compleuit. Eius sacrum corpus primo ad Lipăram insulam, deinde Beneuentum, postremo Romam ad insulam Tiberinam translatum, ibi pia Fidelium veneratione honoratur.",
    "mr:0825-ludovicus-nonus": "Lutetiæ Parisiorum S. Ludôuici confessoris, Regis Francorum, vitæ sanctitate, ac miraculorum gloria illustris.",
-   "mr:0825-eusebius-et-socii": "Romæ sanctorum martyrum Eusebij, Pontiani, Vincentij, & Peregrini, qui primo sub Commŏdo Imperatore in equuleo leuati, neruis quoque distenti, ac deinde fustibus cæsi sunt, flammis circa eorum latera appositis: & cum in laude Christi fidelissime permanerent, plumbatis vsque ad emissionem spiritus mactati sunt.",
+   "mr:0825-eusebius-romae-et-socii": "Romæ sanctorum martyrum Eusebij, Pontiani, Vincentij, & Peregrini, qui primo sub Commŏdo Imperatore in equuleo leuati, neruis quoque distenti, ac deinde fustibus cæsi sunt, flammis circa eorum latera appositis: & cum in laude Christi fidelissime permanerent, plumbatis vsque ad emissionem spiritus mactati sunt.",
    "mr:0825-genesius-mimus": "Item Romæ sancti Genesij martyris, qui primum sub Gentilitate mimus, cum in theatro, spectante Diocletiano Imperatore, mysterijs Christianorum illuderet, a Deo inspiratus, repente conuersus ad fidem; & baptizatus est: mox Imperatoris iussu fustibus crudelissime cæsus, deinde in equuleo suspensus, & vngularum diutissima laceratione vexatus, lampadibus etiam inflammatus, cũ in fide Christi persisteret, dicens: Non est Rex præter Christum, pro quo si millies occidar, ipsum mihi de ore, ipsum mihi de corde auferre non poteritis: martyrij palmã capitis obtruncatione promeruit.",
    "mr:0825-geruntius-italicae": "Italicæ in Hispania sancti Geruntij Episcopi, qui tempore Apostolorum Euangelium in ea prouincia prædicans, post multos labores in carcere quieuit.",
    "mr:0825-genesius-arelatis": "Arelâte in Gallia beati item Genesij, qui exceptoris officio fungens, cum impia edicta, quibus Christiani puniri iubebantur, nollet excipere, & proiectis in publicum tabulis, se Christianum esse testaretur, comprehensus atque decollatus, martyrij gloriam proprio cruore baptizatus accepit.",

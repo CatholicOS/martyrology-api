@@ -423,7 +423,7 @@
    "note": "b"
   }
  ],
- "mr:0110-ioannes-bonus": [
+ "mr:0110-ioannes-bonus-mediolani": [
   {
    "text": "T.8.A.659. num.7.",
    "note": "d"
@@ -591,7 +591,7 @@
    "note": "f"
   }
  ],
- "mr:0114-felix-nolae": [
+ "mr:0114-felix-nolae-presbyter": [
   {
    "text": "T. 4. A. 384. n. 13. & An. 394. n. 87. T. 5. A. 395. n. 52. & a. 412. nu. 29.",
    "note": "a"
@@ -1845,7 +1845,7 @@
    "note": "h"
   }
  ],
- "mr:0216-elias-et-socii": [
+ "mr:0216-elias-caesareae-et-socii": [
   {
    "text": "T. 3. A. 308. n. 4. & seq.",
    "note": "e"
@@ -3167,7 +3167,7 @@
    "note": "h"
   }
  ],
- "mr:0325-quirinus-romae": [
+ "mr:0325-quirinus-romae-pontiani": [
   {
    "text": "T. 2. A. 270. n. 2. & seq.",
    "note": "b"
@@ -3877,7 +3877,7 @@
    "note": "a"
   }
  ],
- "mr:0417-elias-et-socii": [
+ "mr:0417-elias-cordubae-et-socii": [
   {
    "text": "T. x. A. 856 num. 30.",
    "note": "e"
@@ -5061,7 +5061,7 @@
    "note": "b"
   }
  ],
- "mr:0515-petrus-et-socii": [
+ "mr:0515-petrus-lampsaci-et-socii": [
   {
    "text": "cir. A. 240. not. in Sur. Ferrar. sub Decio. cir. A. 253.",
    "note": "d"
@@ -6011,7 +6011,7 @@
    "note": "a"
   }
  ],
- "mr:0607-petrus-et-socii": [
+ "mr:0607-petrus-cordubae-et-socii": [
   {
    "text": "T.10.A.851 nu.4.&seq.",
    "note": "d"
@@ -8841,7 +8841,7 @@
    "note": "b"
   }
  ],
- "mr:0819-andreas-et-socii": [
+ "mr:0819-andreas-ciliciae-et-socii": [
   {
    "text": "T. 2. A. 301 n. 2. & seq.",
    "note": "c"
@@ -9001,7 +9001,7 @@
    "note": "b"
   }
  ],
- "mr:0823-claudius-et-socii": [
+ "mr:0823-claudius-aegearum-et-socii": [
   {
    "text": "T. 2. A. 285. n. 4. & seq.",
    "note": "c"
@@ -9099,7 +9099,7 @@
    "note": "b"
   }
  ],
- "mr:0825-eusebius-et-socii": [
+ "mr:0825-eusebius-romae-et-socii": [
   {
    "text": "T. 2. A. 192. num. 2.",
    "note": "d"
@@ -9959,7 +9959,7 @@
    "note": "e"
   }
  ],
- "mr:0912-macedonius-et-socii": [
+ "mr:0912-macedonius-meri-et-socii": [
   {
    "text": "T. 4. A. 362. n. 5.",
    "note": "c"
@@ -11239,7 +11239,7 @@
    "note": "d"
   }
  ],
- "mr:1013-faustus-et-socii": [
+ "mr:1013-faustus-cordubae-et-socii": [
   {
    "text": "T. 2. A. 298. num. 9.",
    "note": "b"
@@ -11867,7 +11867,7 @@
    "note": "b"
   }
  ],
- "mr:1030-claudius-et-socii": [
+ "mr:1030-claudius-legionis-et-socii": [
   {
    "text": "T. 2. A. 298. nu. 9. & A. 303. n. 138.",
    "note": "g"
@@ -12615,7 +12615,7 @@
    "note": "a"
   }
  ],
- "mr:1115-felix-nolae": [
+ "mr:1115-felix-nolae-episcopus": [
   {
    "text": "In persecutione Dioclet. & Maxim. cir. A. 287. Genebrar.",
    "note": "b"
