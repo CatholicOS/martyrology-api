@@ -1131,7 +1131,7 @@
    "note": "d"
   }
  ],
- "mr:0128-martyres-alexandriae": [
+ "mr:0128-plurimi-martyres-alexandriae-ab-arianis": [
   {
    "text": "T. 3. A. 356. num. 4.",
    "note": "e"
@@ -2877,7 +2877,7 @@
    "note": "d"
   }
  ],
- "mr:0317-plurimi-martyres-alexandriae": [
+ "mr:0317-plurimi-martyres-alexandriae-sub-theodosio": [
   {
    "text": "T. 4. a. 389. nu. 84. & seq.",
    "note": "c"
@@ -5293,7 +5293,7 @@
    "note": "i"
   }
  ],
- "mr:0521-martyres-alexandriae": [
+ "mr:0521-martyres-alexandriae-sub-constantio": [
   {
    "text": "cir. A. 356.",
    "note": "g"
@@ -7387,7 +7387,7 @@
    "note": "f"
   }
  ],
- "mr:0713-serapion-alexandriae": [
+ "mr:0713-serapion-alexandriae-sub-severo": [
   {
    "text": "T. 2. A. 205. n. 27.",
    "note": "e"
@@ -8535,7 +8535,7 @@
    "note": "b"
   }
  ],
- "mr:0810-martyres-alexandriae": [
+ "mr:0810-martyres-alexandriae-sub-valeriano": [
   {
    "text": "T. 2. A. 260. n. 27. & seq.",
    "note": "e"
@@ -12591,7 +12591,7 @@
    "note": "f"
   }
  ],
- "mr:1114-serapion-alexandriae": [
+ "mr:1114-serapion-alexandriae-sub-decio": [
   {
    "text": "T. 2. A. 252. nu. 5. & A. 385. nu. 17.",
    "note": "b"
