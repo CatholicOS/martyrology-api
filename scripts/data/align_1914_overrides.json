@@ -25,7 +25,7 @@
   },
   "1-7-0": "mr:0107-relatio-pueri-iesu-de-aegypto",
   "1-11-8": {
-   "coin": "anastasius-et-socii",
+   "coin": "anastasius-soractis-et-socii",
    "subject_la": "Sancti Anastasius et socii",
    "subject_en": "Saints Anastasius and Companions"
   },
@@ -43,7 +43,7 @@
   },
   "1-17-0": "mr:0117-antonius-thebaidis",
   "1-18-0": {
-   "coin": "cathedra-petri-apostoli",
+   "coin": "cathedra-petri-romae",
    "subject_la": "Cathedra sancti Petri Apostoli Romae",
    "subject_en": "Chair of Saint Peter the Apostle at Rome"
   },
@@ -224,7 +224,7 @@
    "subject_en": "Saint Secundus"
   },
   "3-31-1": {
-   "coin": "theodulus-et-socii",
+   "coin": "theodulus-africae-et-socii",
    "subject_la": "Sancti Theodulus, Anesius, Felix, Cornelia et socii",
    "subject_en": "Saints Theodulus, Anesius, Felix, Cornelia and Companions"
   },
@@ -499,7 +499,7 @@
    "subject_en": "Saint John"
   },
   "6-23-6": "mr:0623-ediltrudis-eliensis",
-  "6-24-2": "mr:0624-faustus-et-socii",
+  "6-24-2": "mr:0624-faustus-romae-et-socii",
   "6-24-7": {
    "coin": "ioannes-therestus",
    "subject_la": "Sanctus Joannes Therestus",
@@ -1324,7 +1324,7 @@
   "5-4-2": "mr:0504-triginta-novem-martyres-phaenonis",
   "5-5-9": "mr:0505-hilarius-lirinensis",
   "5-7-5": "mr:0507-benedictus-ii",
-  "5-11-2": "mr:0511-maximus-et-socii",
+  "5-11-2": "mr:0511-maximus-bassus-et-fabius",
   "5-11-8": "mr:0511-illuminatus",
   "5-14-7": "mr:0514-pachomius-thebaidis",
   "5-15-2": "mr:0515-mancius-eborae",
@@ -1403,7 +1403,7 @@
   "10-13-4": "mr:1013-daniel-et-socii",
   "10-14-6": "mr:1014-burchardus-herbipoli",
   "10-17-0": "mr:1017-hedwigis-trebnicensis",
-  "10-17-3": "mr:1017-victor-et-socii",
+  "10-17-3": "mr:1017-victor-alexander-et-marianus",
   "10-17-5": "mr:1017-andreas-constantinopoli",
   "10-18-3": "mr:1018-athenodorus-neocaesareae",
   "10-21-2": "mr:1021-asterius-ostiae",
@@ -1421,7 +1421,7 @@
   "11-14-8": "mr:1114-iucundus",
   "11-15-0": "mr:1115-gertrudis-magna",
   "11-15-4": "mr:1115-habib-edessae",
-  "11-15-5": "mr:1115-secundus-et-socii",
+  "11-15-5": "mr:1115-secundus-fidentianus-et-varicus",
   "11-18-1": "mr:1118-hesychius-antiochiae",
   "11-19-5": "mr:1119-crispinus-astigitanus",
   "11-20-9": "mr:1120-benignus-mediolani",
