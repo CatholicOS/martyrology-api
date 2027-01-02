@@ -97,7 +97,7 @@
    "mr:0208-ioannes-de-matha": "St. John of Matha, confessor, founder of the Order of the Most Holy Trinity, for the redemption of captives, who reposed in the Lord on the 17th of December.",
    "mr:0208-hieronymus-emiliani": "Also, St. Jerome Aemiliani, confessor, founder of the Congregation of Somascha, who slept in the Lord on the 8th of this month. He was numbered among the Saints by Clement XIII., his feast being assigned to the 20th of July.",
    "mr:0208-paulus-et-socii": "At Rome, the holy martyrs Paul, Lucius, and Cyriacus.",
-   "mr:0208-dionysius-et-socii": "In the Lesser Armenia, the birthday of the holy martyrs Denis, Aemilian and Sebastian.",
+   "mr:0208-dionysius-aemilianus-et-sebastianus": "In the Lesser Armenia, the birthday of the holy martyrs Denis, Aemilian and Sebastian.",
    "mr:0208-cointha-alexandriae": "At Alexandria, under the emperor Decius, the martyr St. Cointha, whom the Pagans seized, led to the idols and urged to adore them. As she refused with horror, they put her feet in chains, and dragged her through the streets of the city, mangling her body in a barbarous manner.",
    "mr:0208-martyres-monachi-dii-constantinopolitani": "At Constantinople, the birthday of the holy martyrs, monks of the monastery of Dius, who, bringing the letter of pope St. Felix against Acacius, were barbarously killed for their defence of the Catholic faith.—",
    "mr:0208-martyres-persidis": "In Persia, in the time of king Cabades, the commemoration of the holy martyrs, who were put to death by various kinds of torments on account of their faith in Christ.",
@@ -114,7 +114,7 @@
   "elogia": {
    "mr:0209-cyrillus": "At Alexandria, St. Cyril, bishop and doctor of the church. He is mentioned on the 28th of January.",
    "mr:0209-apollonia-alexandriae": "In the same city, in the reign of Decius, the birthday of St. Apollonia, virgin, who had all her teeth plucked out by the persecutors; then having constructed and lighted a pyre, they threatened to burn her alive, unless she repeated certain impious words after them. Deliberating awhile with herself, she suddenly slipped from their grasp, and feeling an inspiration of the Holy Ghost, rushed voluntarily into the fire which they had prepared. The very authors of her death were struck with terror at the sight of a woman who was more willing to die than they to condemn her.",
-   "mr:0209-alexander-et-socii": "At Rome, the passion of the holy martyrs Alexander, and thirty-eight others crowned with him.",
+   "mr:0209-alexander-romae-et-socii": "At Rome, the passion of the holy martyrs Alexander, and thirty-eight others crowned with him.",
    "mr:0209-ammonius-et-alexander": "At Solum, in Cyprus, the holy martyrs Ammonius and Alexander.",
    "mr:0209-nicephorus": "At Antioch, under the emperor Valerian, St. Nicephorus, martyr, who was beheaded and thus received the crown of martyrdom.",
    "mr:0209-primus-et-donatus": "In Africa, in a village called Lemelis, the holy martyrs Primus and Donatus, deacons, who were killed by the Donatists for defending an altar in the church.",
@@ -142,7 +142,7 @@
    "mr:0211-maria-de-lourdes": "At Lourdes, in France, the apparition of the Blessed Virgin Mary Immaculate.",
    "mr:0211-saturninus-et-socii": "In Africa, during the persecution of Diocletian, the birthday of the holy martyrs Saturninus, a priest, Dativus, Felix, Ampelius, and their companions. They had, as was their custom, assembled for Mass, when they were seized by the soldiers and put to death, under the proconsul Anolinus.",
    "mr:0211-plurimi-martyres-numidiae": "In Numidia, in the same persecution, the commemoration of many holy martyrs, who, refusing after their apprehension to deliver the holy Scriptures, conformably to the imperial edict, were given over to most painful torments and slain.",
-   "mr:0211-lucius-et-socii": "At Adrianople, the holy martyrs Lucius, bishop, and his companions. Lucius suffered much from the Arians under Constantius, and terminated his martyrdom in prison. The others, who were among the principal citizens, refusing to communicate with the Arians, just then anathematized in the Council of Sardica, were condemned to capital punishment by Count Philagrius.",
+   "mr:0211-lucius-hadrianopoli-et-socii": "At Adrianople, the holy martyrs Lucius, bishop, and his companions. Lucius suffered much from the Arians under Constantius, and terminated his martyrdom in prison. The others, who were among the principal citizens, refusing to communicate with the Arians, just then anathematized in the Council of Sardica, were condemned to capital punishment by Count Philagrius.",
    "mr:0211-desiderius": "At Lyons, St. Desiderius, bishop of Vienne, and martyr.",
    "mr:0211-calocerus": "At Ravenna, St. Calocerus, bishop and confessor.",
    "mr:0211-lazarus-mediolani": "At Milan, St. Lazarus, bishop.",
@@ -186,7 +186,7 @@
    "mr:0214-valentinus-romae": "At Rome, on the Flaminian road, in the time of the emperor Claudius, the birthday of blessed Valentine, priest and martyr, who after having cured and instructed many persons, was beaten with clubs and beheaded.",
    "mr:0214-vitalis-spoleti": "Also, at Rome, the holy martyrs Vitalis, Felicula, and Zeno.",
    "mr:0214-valentinus-interamnae": "At Teramo, St. Valentine, bishop and martyr, who was scourged, committed to prison, and as he remained unshaken in his faith, was taken out of his dungeon in the dead of night and beheaded by order of Placidus, prefect of the city.—",
-   "mr:0214-proculus-et-socii": "In the same place, the holy martyrs Proculus, Ephebus and Apollonius, who, whilst watching by the body of St. Valentine, were arrested and put to the sword by the command of the ex-consul Leontius.",
+   "mr:0214-proculus-interamnae-et-socii": "In the same place, the holy martyrs Proculus, Ephebus and Apollonius, who, whilst watching by the body of St. Valentine, were arrested and put to the sword by the command of the ex-consul Leontius.",
    "mr:0214-bassianus-et-socii": "At Alexandria, the holy martyrs Bassus, Anthony, and Protolicus, who were cast into the sea.",
    "mr:0214-cyrio-et-socii": "Also, the holy martyrs Cyrion, priest, Bassian, lector, Agatho, exorcist, and Moses, who perished in the flames and took their flight to heaven.",
    "mr:0214-dionysius-et-ammonius": "In the same city, the Saints Denis and Ammonius, who were beheaded.",
@@ -242,8 +242,8 @@
   "titulus": "The Eighteenth Day of February",
   "elogia": {
    "mr:0218-simeon-hierosolymorum": "At Jerusalem, the birthday of St. Simeon, bishop and martyr, who is said to have been the son of Cleophas, and a relative of the Saviour according to the flesh. He was consecrated bishop of Jerusalem after St. James, the brother of our Lord, and in the persecution of Trajan, after having endured many torments, he consummated his martyrdom. All who were present, even the judge himself, were astonished that a man one hundred and twenty years of age could bear the torment of crucifixion with such fortitude and constancy.",
-   "mr:0218-maximus-et-socii": "At Ostia, the holy martyrs Maximus and his brother Claudius, and Praepedigna, the wife of Claudius, with her two sons Alexander and Cutias, all of an illustrious family. By the order of Diocletian, they were apprehended and sent into exile. Afterwards being burned alive, they offered to God the sweet-smelling sacrifice of martyrdom. Their remains were cast into the river, but the Christians found them and buried them near that city.",
-   "mr:0218-lucius-et-socii": "In Africa, the holy martyrs Lucius, Sylvanus, Rutulus, Classicus, Secundinus, Fructulus, and Maximus.",
+   "mr:0218-maximus-ostiae-et-socii": "At Ostia, the holy martyrs Maximus and his brother Claudius, and Praepedigna, the wife of Claudius, with her two sons Alexander and Cutias, all of an illustrious family. By the order of Diocletian, they were apprehended and sent into exile. Afterwards being burned alive, they offered to God the sweet-smelling sacrifice of martyrdom. Their remains were cast into the river, but the Christians found them and buried them near that city.",
+   "mr:0218-lucius-africae-et-socii": "In Africa, the holy martyrs Lucius, Sylvanus, Rutulus, Classicus, Secundinus, Fructulus, and Maximus.",
    "mr:0218-flavianus-constantinopolitanus": "At Constantinople, the holy bishop Flavian, who for having defended the Catholic faith at Ephesus, was buffeted and kicked by the partisans of the impious Dioscorus, and being banished, ended his life within three days.",
    "mr:0218-helladius-toletanus": "At Toledo, St. Helladius, bishop and confessor."
   },
@@ -370,7 +370,7 @@
  "27": {
   "titulus": "The Twenty-seventh Day of February",
   "elogia": {
-   "mr:0227-alexander-et-socii": "At Rome, the birthday of the holy martyrs Alexander, Abundius, Antigonus, and Fortunatus.—",
+   "mr:0227-alexander-abundius-antigonus-et-fortunatus": "At Rome, the birthday of the holy martyrs Alexander, Abundius, Antigonus, and Fortunatus.—",
    "mr:0227-iulianus-et-eunus": "At Alexandria, the passion of St. Julian, martyr. Although he was so afflicted with the gout that he could neither walk, nor stand, he was taken before the judge with two servants, who carried him in a chair. One of these denied his faith, but the other, named Eunus, persevered with Julian in confessing Christ. Both were set on camels, led through the whole city, scourged, and burned alive in the presence of the people.",
    "mr:0227-besas-alexandriae": "In the same city, St. Besas, a soldier, who was denounced to the judge, because he had reproved those who insulted the martyrs just mentioned. As he continued to proclaim his attachment to the faith, he was beheaded.",
    "mr:0227-leander-hispali": "At Seville, in Spain, the birthday of St. Leander, bishop of that city, by whose preaching and labors, with the assistance of King Recared, the nation of the Visigoths was converted from the Arian impiety to the Catholic faith.",

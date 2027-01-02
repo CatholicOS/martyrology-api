@@ -53,7 +53,7 @@
   "elogia": {
    "mr:0104-octava-innocentium-martyrum": "The Octave of the Holy Innocents.",
    "mr:0104-titus": "In Crete, the birthday of St. Titus, who was consecrated bishop of that island by the apostle St. Paul. After having faithfully performed the duty of preaching the Gospel, he reached the end of his blessed life, and was buried in the church of which he had been made a worthy minister by the holy apostle.",
-   "mr:0104-priscus-et-socii": "At Rome, in the reign of the impious Julian, the holy martyrs Priscus, priest, Priscillian, cleric, and Benedicta, a religious woman, who ended their martyrdom by the sword.",
+   "mr:0104-priscus-romae-et-socii": "At Rome, in the reign of the impious Julian, the holy martyrs Priscus, priest, Priscillian, cleric, and Benedicta, a religious woman, who ended their martyrdom by the sword.",
    "mr:0104-dafrosa": "Also, at Rome, under the same emperor, blessed Dafrosa, wife of the martyr St. Flavian. After her husband had been killed, she was first banished, and then beheaded.",
    "mr:0104-hermes-et-caius": "At Bologna, the Saints Hermes, Aggaeus, and Caius, martyrs, who suffered under the emperor Maximian.",
    "mr:0104-mavilus": "At Adrumetum, in Africa, in the persecution of Severus, the commemoration of St. Mavilus, martyr, who, being condemned by the most cruel president Scapula to be devoured by wild beasts, received the crown of martyrdom.",
@@ -82,7 +82,7 @@
   "elogia": {
    "mr:0106-epiphania-domini": "The Epiphany of Our Lord.",
    "mr:0106-macra": "In the diocese of Rheims, the martyrdom of St. Macra, virgin, who, in the persecution of Diocletian, was cast into the fire by order of the governor Rictiovarus. As she remained uninjured, she had her breasts cut off, was imprisoned in a foul dungeon, rolled upon broken earthenware and burning coals, and finally she gave up her soul while engaged in prayer.",
-   "mr:0106-martyres-africae": "In Africa, the commemoration of many holy martyrs, who were burned at the stake in the persecution of Severus.",
+   "mr:0106-martyres-africae-sub-severo": "In Africa, the commemoration of many holy martyrs, who were burned at the stake in the persecution of Severus.",
    "mr:0106-melanius": "At Rennes, in France, St. Melanius, bishop and confessor, who, after a life remarkable for virtues innumerable, with his thoughts constantly fixed on heaven, gloriously departed from this world.",
    "mr:0106-andreas-corsini": "At Florence, St. Andrew Corsini, a Florentine Carmelite and bishop of Fiesoli. Being celebrated for miracles, he was ranked among the Saints by Urban VIII. His festival is kept on the 4th of February.",
    "mr:0106-nilammo": "At Geris, in Egypt, St. Nilammon, anchoret, who, whilst he was carried to a bishopric against his will, gave up his soul to God in prayer."
@@ -156,7 +156,7 @@
    "mr:0111-leucius-brundisii": "At Brindisi, St. Leucius, bishop and confessor.",
    "mr:0111-theodosius-coenobiarcha": "In Cappadocia, in a village called Magariassum, St. Theodosius, abbot, who, after great sufferings for the Catholic faith, finally rested in peace.",
    "mr:0111-palaemon-tabennesi": "In Thebais, St. Palaemon, abbot, who was the teacher of St. Pachomius.",
-   "mr:0111-anastasius-et-socii": "At Suppentonia, near Mount Soractes, the holy monk Anastasius, and his companions, who were called by a voice from heaven to enter the kingdom of God.",
+   "mr:0111-anastasius-soractis-et-socii": "At Suppentonia, near Mount Soractes, the holy monk Anastasius, and his companions, who were called by a voice from heaven to enter the kingdom of God.",
    "mr:0111-honorata-papiae": "At Pavia, St. Honorata, virgin."
   },
   "conclusio": null
@@ -253,7 +253,7 @@
  "18": {
   "titulus": "The Eighteenth Day of January",
   "elogia": {
-   "mr:0118-cathedra-petri-apostoli": "The Chair of the apostle St. Peter. This festival was instituted to commemorate the establishment of the Holy See at Rome.",
+   "mr:0118-cathedra-petri-romae": "The Chair of the apostle St. Peter. This festival was instituted to commemorate the establishment of the Holy See at Rome.",
    "mr:0118-prisca-romae": "In the same place, under the emperor Claudius, the passion of St. Prisca, virgin and martyr, who, after undergoing many torments, was crowned with martyrdom.",
    "mr:0118-moseus-et-ammonius": "In Pontus, the birthday of the holy martyrs Moseus and Ammonius, soldiers, who were first condemned to work in the metal mines, and then cast into the fire.",
    "mr:0118-athenogenes": "In the same country, St. Athenogenes, an aged divine, who, on the point of enduring martyrdom by fire, joyfully sang a hymn, which he left in writing to his disciples.",
@@ -305,7 +305,7 @@
   "elogia": {
    "mr:0122-vincentius-caesaraugustanus": "At Valencia, in Spain, while the wicked Dacian was governor, St. Vincent, deacon and martyr, who, after suffering imprisonment, hunger, the torture, the disjointing of his limbs; after being burned with plates of heated metal and on the gridiron, and tormented in other ways, took his flight to heaven, there to receive the reward of martyrdom. His noble triumph over his sufferings has been elegantly set forth in verse by Prudentius, and highly eulogized by St. Augustine and pope St. Leo.",
    "mr:0122-anastasius-sergiopolis": "At Rome, at Aquae Salviae, St. Anastasius, a Persian monk, who, after suffering much at Caesarea, in Palestine, from imprisonment, stripes and fetters, had to bear many afflictions from Chosroes, king of Persia, who caused him to be beheaded. He had sent before him to martyrdom seventy of his companions, who were precipitated into rivers. His head was brought to Rome, together with his venerable likeness, by the sight of which the demons are expelled, and diseases cured, as is attested by the Acts of the second council of Nicaea.",
-   "mr:0122-vincentius-et-socii": "At Embrun, in France, the holy martyrs Vincent, Orontius, and Victor, who were crowned with martyrdom in the persecution of Diocletian.",
+   "mr:0122-vincentius-ebroduni-et-socii": "At Embrun, in France, the holy martyrs Vincent, Orontius, and Victor, who were crowned with martyrdom in the persecution of Diocletian.",
    "mr:0122-gaudentius-novariae": "At Novara, St. Gaudentius, bishop and confessor.",
    "mr:0122-dominicus-sorae": "At Sora, the abbot St. Dominic, renowned for miracles."
   },
@@ -384,7 +384,7 @@
    "mr:0128-agnes-romae": "At Rome, the second feast of St. Agnes.",
    "mr:0128-flavianus": "In the same place, St. Flavian, martyr, who suffered under Diocletian.",
    "mr:0128-thyrsus-et-socii": "At Apollonia, the holy martyrs Thyrsus, Leucius, and Callinicus, who were made to undergo various torments in the time of the emperor Decius. Thyrsus and Callinicus consummated their martyrdom by being beheaded; Leucius, being called by a heavenly voice, yielded his soul to God.—",
-   "mr:0128-leonides-et-socii": "In Thebais, the holy martyrs Leonides and his companions, who obtained the palm of martyrdom in the time of Diocletian.",
+   "mr:0128-leonides-thebaidis-et-socii": "In Thebais, the holy martyrs Leonides and his companions, who obtained the palm of martyrdom in the time of Diocletian.",
    "mr:0128-plurimi-martyres-alexandriae-ab-arianis": "At Alexandria, the commemoration of many holy martyrs, who, whilst they were at Mass in the church on this day, were put to death in various manners by the followers of Syrian, an Arian general.",
    "mr:0128-cyrillus-alexandriae": "Also, St. Cyril, bishop of the same city, a most celebrated defender of the Catholic faith, who rested in peace with a great reputation for learning and sanctity.",
    "mr:0128-valerius": "At Saragossa, St. Valerius, bishop.",

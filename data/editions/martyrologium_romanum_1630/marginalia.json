@@ -195,7 +195,7 @@
    "note": "f"
   }
  ],
- "mr:0104-priscus-et-socii": [
+ "mr:0104-priscus-romae-et-socii": [
   {
    "text": "T.4. A.16. nu.373.",
    "note": "c"
@@ -289,7 +289,7 @@
    "note": "b"
   }
  ],
- "mr:0106-martyres-africae": [
+ "mr:0106-martyres-africae-sub-severo": [
   {
    "text": "tom. 2. ann. 105. nu. 17. & 18. to. 2. an. 201. nu. 32.",
    "note": "c"
@@ -447,7 +447,7 @@
    "note": "e"
   }
  ],
- "mr:0111-anastasius-et-socii": [
+ "mr:0111-anastasius-soractis-et-socii": [
   {
    "text": "T.6.A.511. nu. 21. & seq.",
    "note": "k"
@@ -749,7 +749,7 @@
    "note": "d"
   }
  ],
- "mr:0118-cathedra-petri-apostoli": [
+ "mr:0118-cathedra-petri-romae": [
   {
    "text": "to. 1. an. 44. num. 25. & seq. & an. 45. num. 1. & seq. & num. 11. & seq.",
    "note": "a"
@@ -919,7 +919,7 @@
    "note": "a"
   }
  ],
- "mr:0122-vincentius-et-socii": [
+ "mr:0122-vincentius-ebroduni-et-socii": [
   {
    "text": "T.2.A.303. nu.138.",
    "note": "e"
@@ -1125,7 +1125,7 @@
    "note": "h"
   }
  ],
- "mr:0128-leonides-et-socii": [
+ "mr:0128-leonides-thebaidis-et-socii": [
   {
    "text": "T. 3. A. 310. n. 24.",
    "note": "d"
@@ -1669,7 +1669,7 @@
    "note": "f"
   }
  ],
- "mr:0211-lucius-et-socii": [
+ "mr:0211-lucius-hadrianopoli-et-socii": [
   {
    "text": "T. 3. A. 348 n. 2. & seq.",
    "note": "c"
@@ -1797,7 +1797,7 @@
    "note": "h"
   }
  ],
- "mr:0214-proculus-et-socii": [
+ "mr:0214-proculus-interamnae-et-socii": [
   {
    "text": "cir. A. 273.",
    "note": "d"
@@ -1931,7 +1931,7 @@
    "note": "e"
   }
  ],
- "mr:0218-maximus-et-socii": [
+ "mr:0218-maximus-ostiae-et-socii": [
   {
    "text": "T.2.A.294. n.6. & seq. & An 295. num.8.",
    "note": "b"
@@ -3353,7 +3353,7 @@
    "note": "d"
   }
  ],
- "mr:0331-theodulus-et-socii": [
+ "mr:0331-theodulus-africae-et-socii": [
   {
    "text": "T.5.A.420. n.22",
    "note": "b"
@@ -4011,7 +4011,7 @@
    "note": "c"
   }
  ],
- "mr:0420-victor-et-socii": [
+ "mr:0420-victor-nicomediae-et-socii": [
   {
    "text": "T.2.A.305 n.17.",
    "note": "b"
@@ -4671,7 +4671,7 @@
    "note": "b"
   }
  ],
- "mr:0506-ioannes-apostolus-et-evangelista": [
+ "mr:0506-ioannes-ante-portam-latinam": [
   {
    "text": "T 1. An. 92. num. 1. & seq & T. 2. A. 108 n. 10.",
    "note": "a"
@@ -4857,13 +4857,13 @@
    "note": "a"
   }
  ],
- "mr:0510-nazarius-et-celsus": [
+ "mr:0510-inventio-nazarii-et-celsi": [
   {
    "text": "A 395. Bar. in vit. Ambros.",
    "note": "i"
   }
  ],
- "mr:0511-anastasius-et-socii": [
+ "mr:0511-anastasius-camerini-et-socii": [
   {
    "text": "T.2.A.254. nu. 29",
    "note": "d"
@@ -4899,7 +4899,7 @@
    "note": "g"
   }
  ],
- "mr:0511-maximus-et-socii": [
+ "mr:0511-maximus-bassus-et-fabius": [
   {
    "text": "T.2.A.302. nu.113.",
    "note": "c"
@@ -6255,7 +6255,7 @@
    "note": "e"
   }
  ],
- "mr:0614-basilius-magnus": [
+ "mr:0614-ordinatio-basilii-magni": [
   {
    "text": "Plura T. 3. A. 154 nu. 27. & sequ. & T. 4. An. 368. n. 84. & seq. & a. 369. nu. 44. & seq. & a. 370. & 371 plura obijt A. 368 n. 2. & seq.",
    "note": "a"
@@ -7827,7 +7827,7 @@
    "note": "h"
   }
  ],
- "mr:0724-victor-et-socii": [
+ "mr:0724-victor-emeritae-et-socii": [
   {
    "text": "T.2.A. 303. nu. 139.",
    "note": "e"
@@ -8159,7 +8159,7 @@
    "note": "c"
   }
  ],
- "mr:0801-leontius-et-socii": [
+ "mr:0801-leontius-pergae-et-socii": [
   {
    "text": "T. 3. A. 305. n. 17.",
    "note": "f"
@@ -9453,7 +9453,7 @@
    "note": "b"
   }
  ],
- "mr:0901-ammon-et-socii": [
+ "mr:0901-ammon-heracleae-et-socii": [
   {
    "text": "T. 3. A. 316. n. 12.",
    "note": "i"
@@ -9633,7 +9633,7 @@
    "note": "f"
   }
  ],
- "mr:0904-theodorus-et-socii": [
+ "mr:0904-theodorus-oceanus-ammianus-et-iulianus": [
   {
    "text": "T. 2. A. 305. nu. 87.",
    "note": "g"
@@ -9697,7 +9697,7 @@
    "note": "g"
   }
  ],
- "mr:0906-faustus-et-socii": [
+ "mr:0906-faustus-et-macarius": [
   {
    "text": "de hoc tertio T. 2. An. 260. n. 19.",
    "note": "c"
@@ -9773,7 +9773,7 @@
    "note": "c"
   }
  ],
- "mr:0908-ammon-et-socii": [
+ "mr:0908-ammon-theophilus-et-neoterius": [
   {
    "text": "T. 2. A. 253. nn. 107. & seq.",
    "note": "c"
@@ -10091,7 +10091,7 @@
    "note": "k"
   }
  ],
- "mr:0915-maximus-et-socii": [
+ "mr:0915-maximus-hadrianopoli-et-socii": [
   {
    "text": "T. 3. A. 311. num. 19.",
    "note": "e"
@@ -10307,7 +10307,7 @@
    "note": "d"
   }
  ],
- "mr:0920-theodorus-et-socii": [
+ "mr:0920-theodorus-et-philippa": [
   {
    "text": "T. 2. A. 154. nu. 3.",
    "note": "h"
@@ -11565,7 +11565,7 @@
    "note": "g"
   }
  ],
- "mr:1022-alexander-et-socii": [
+ "mr:1022-alexander-et-heraclius": [
   {
    "text": "T 2 A. 154. nu. 3.",
    "note": "c"
@@ -13087,7 +13087,7 @@
    "note": "f"
   }
  ],
- "mr:1126-faustus-et-socii": [
+ "mr:1126-faustus-dius-et-ammonius": [
   {
    "text": "T. 2. A. 302. nu. 84.",
    "note": "b"

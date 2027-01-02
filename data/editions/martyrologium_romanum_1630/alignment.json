@@ -125,7 +125,7 @@
    "method": "same-day",
    "score": 0.869
   },
-  "mr:0104-priscus-et-socii": {
+  "mr:0104-priscus-romae-et-socii": {
    "method": "same-day",
    "score": 0.975
   },
@@ -197,7 +197,7 @@
    "method": "same-day",
    "score": 0.977
   },
-  "mr:0106-martyres-africae": {
+  "mr:0106-martyres-africae-sub-severo": {
    "method": "same-day",
    "score": 0.941
   },
@@ -361,7 +361,7 @@
    "method": "same-day",
    "score": 0.8
   },
-  "mr:0111-anastasius-et-socii": {
+  "mr:0111-anastasius-soractis-et-socii": {
    "method": "same-day",
    "score": 0.903
   },
@@ -569,7 +569,7 @@
    "method": "same-day",
    "score": 0.946
   },
-  "mr:0118-cathedra-petri-apostoli": {
+  "mr:0118-cathedra-petri-romae": {
    "method": "same-day",
    "score": 1.0
   },
@@ -673,7 +673,7 @@
    "method": "same-day",
    "score": 0.892
   },
-  "mr:0122-vincentius-et-socii": {
+  "mr:0122-vincentius-ebroduni-et-socii": {
    "method": "same-day",
    "score": 0.797
   },
@@ -837,7 +837,7 @@
    "method": "same-day",
    "score": 0.952
   },
-  "mr:0128-leonides-et-socii": {
+  "mr:0128-leonides-thebaidis-et-socii": {
    "method": "same-day",
    "score": 0.957
   },
@@ -1153,7 +1153,7 @@
    "method": "same-day",
    "score": 0.958
   },
-  "mr:0208-dionysius-et-socii": {
+  "mr:0208-dionysius-aemilianus-et-sebastianus": {
    "method": "same-day",
    "score": 0.876
   },
@@ -1185,7 +1185,7 @@
    "method": "same-day",
    "score": 0.781
   },
-  "mr:0209-alexander-et-socii": {
+  "mr:0209-alexander-romae-et-socii": {
    "method": "same-day",
    "score": 0.968
   },
@@ -1245,7 +1245,7 @@
    "method": "same-day",
    "score": 0.932
   },
-  "mr:0211-lucius-et-socii": {
+  "mr:0211-lucius-hadrianopoli-et-socii": {
    "method": "same-day",
    "score": 0.885
   },
@@ -1349,7 +1349,7 @@
    "method": "same-day",
    "score": 0.843
   },
-  "mr:0214-proculus-et-socii": {
+  "mr:0214-proculus-interamnae-et-socii": {
    "method": "same-day",
    "score": 0.81
   },
@@ -1469,11 +1469,11 @@
    "method": "same-day",
    "score": 0.9
   },
-  "mr:0218-maximus-et-socii": {
+  "mr:0218-maximus-ostiae-et-socii": {
    "method": "same-day",
    "score": 0.904
   },
-  "mr:0218-lucius-et-socii": {
+  "mr:0218-lucius-africae-et-socii": {
    "method": "same-day",
    "score": 0.972
   },
@@ -1717,7 +1717,7 @@
    "method": "same-day",
    "score": 0.914
   },
-  "mr:0227-alexander-et-socii": {
+  "mr:0227-alexander-abundius-antigonus-et-fortunatus": {
    "method": "same-day",
    "score": 0.973
   },
@@ -1809,7 +1809,7 @@
    "method": "same-day",
    "score": 0.973
   },
-  "mr:0302-lucius-et-socii": {
+  "mr:0302-lucius-absalon-et-lorgius": {
    "method": "same-day",
    "score": 0.961
   },
@@ -2649,7 +2649,7 @@
    "method": "same-day",
    "score": 0.879
   },
-  "mr:0331-theodulus-et-socii": {
+  "mr:0331-theodulus-africae-et-socii": {
    "method": "same-day",
    "score": 0.974
   },
@@ -2829,7 +2829,7 @@
    "method": "same-day",
    "score": 0.923
   },
-  "mr:0407-cyriacus-et-socii": {
+  "mr:0407-cyriacus-nicomediae-et-socii": {
    "method": "same-day",
    "score": 0.962
   },
@@ -3209,7 +3209,7 @@
    "method": "same-day",
    "score": 0.947
   },
-  "mr:0420-victor-et-socii": {
+  "mr:0420-victor-nicomediae-et-socii": {
    "method": "same-day",
    "score": 0.667
   },
@@ -3721,7 +3721,7 @@
    "method": "same-day",
    "score": 0.2
   },
-  "mr:0506-ioannes-apostolus-et-evangelista": {
+  "mr:0506-ioannes-ante-portam-latinam": {
    "method": "same-day",
    "score": 0.847
   },
@@ -3877,7 +3877,7 @@
    "method": "same-day",
    "score": 0.991
   },
-  "mr:0510-nazarius-et-celsus": {
+  "mr:0510-inventio-nazarii-et-celsi": {
    "method": "same-day",
    "score": 0.919
   },
@@ -3893,11 +3893,11 @@
    "method": "same-day",
    "score": 0.907
   },
-  "mr:0511-maximus-et-socii": {
+  "mr:0511-maximus-bassus-et-fabius": {
    "method": "same-day",
    "score": 0.919
   },
-  "mr:0511-anastasius-et-socii": {
+  "mr:0511-anastasius-camerini-et-socii": {
    "method": "same-day",
    "score": 0.972
   },
@@ -4949,7 +4949,7 @@
    "method": "same-day",
    "score": 0.903
   },
-  "mr:0614-basilius-magnus": {
+  "mr:0614-ordinatio-basilii-magni": {
    "method": "override",
    "score": null
   },
@@ -5261,7 +5261,7 @@
    "method": "same-day",
    "score": 0.838
   },
-  "mr:0624-faustus-et-socii": {
+  "mr:0624-faustus-romae-et-socii": {
    "method": "same-day",
    "score": 0.874
   },
@@ -6237,7 +6237,7 @@
    "method": "same-day",
    "score": 0.976
   },
-  "mr:0724-victor-et-socii": {
+  "mr:0724-victor-emeritae-et-socii": {
    "method": "same-day",
    "score": 0.956
   },
@@ -6497,7 +6497,7 @@
    "method": "same-day",
    "score": 0.974
   },
-  "mr:0801-leontius-et-socii": {
+  "mr:0801-leontius-pergae-et-socii": {
    "method": "same-day",
    "score": 0.972
   },
@@ -6785,7 +6785,7 @@
    "method": "same-day",
    "score": 0.937
   },
-  "mr:0810-bassa-et-socii": {
+  "mr:0810-bassa-paula-et-agathonica": {
    "method": "same-day",
    "score": 0.949
   },
@@ -7325,7 +7325,7 @@
    "method": "same-day",
    "score": 0.881
   },
-  "mr:0826-simplicius-et-socii": {
+  "mr:0826-simplicius-constantius-et-victorianus": {
    "method": "same-day",
    "score": 0.923
   },
@@ -7557,7 +7557,7 @@
    "method": "same-day",
    "score": 0.955
   },
-  "mr:0901-ammon-et-socii": {
+  "mr:0901-ammon-heracleae-et-socii": {
    "method": "same-day",
    "score": 0.943
   },
@@ -7697,7 +7697,7 @@
    "method": "same-day",
    "score": 0.98
   },
-  "mr:0904-theodorus-et-socii": {
+  "mr:0904-theodorus-oceanus-ammianus-et-iulianus": {
    "method": "same-day",
    "score": 0.983
   },
@@ -7761,7 +7761,7 @@
    "method": "same-day",
    "score": 0.893
   },
-  "mr:0906-faustus-et-socii": {
+  "mr:0906-faustus-et-macarius": {
    "method": "same-day",
    "score": 0.968
   },
@@ -7829,7 +7829,7 @@
    "method": "same-day",
    "score": 0.376
   },
-  "mr:0908-ammon-et-socii": {
+  "mr:0908-ammon-theophilus-et-neoterius": {
    "method": "same-day",
    "score": 0.946
   },
@@ -8061,7 +8061,7 @@
    "method": "same-day",
    "score": 0.906
   },
-  "mr:0915-maximus-et-socii": {
+  "mr:0915-maximus-hadrianopoli-et-socii": {
    "method": "same-day",
    "score": 0.925
   },
@@ -8249,7 +8249,7 @@
    "method": "same-day",
    "score": 0.994
   },
-  "mr:0920-theodorus-et-socii": {
+  "mr:0920-theodorus-et-philippa": {
    "method": "same-day",
    "score": 0.952
   },
@@ -8621,7 +8621,7 @@
    "method": "same-day",
    "score": 0.949
   },
-  "mr:1001-priscus-et-socii": {
+  "mr:1001-priscus-tomis-et-socii": {
    "method": "same-day",
    "score": 0.976
   },
@@ -8941,7 +8941,7 @@
    "method": "same-day",
    "score": 0.878
   },
-  "mr:1011-anastasius-et-socii": {
+  "mr:1011-anastasius-placidus-et-genesius": {
    "method": "same-day",
    "score": 0.971
   },
@@ -9169,7 +9169,7 @@
    "method": "same-day",
    "score": 0.932
   },
-  "mr:1017-victor-et-socii": {
+  "mr:1017-victor-alexander-et-marianus": {
    "method": "same-day",
    "score": 0.965
   },
@@ -9313,7 +9313,7 @@
    "method": "same-day",
    "score": 0.97
   },
-  "mr:1022-alexander-et-socii": {
+  "mr:1022-alexander-et-heraclius": {
    "method": "same-day",
    "score": 0.979
   },
@@ -10193,7 +10193,7 @@
    "method": "same-day",
    "score": 0.899
   },
-  "mr:1115-secundus-et-socii": {
+  "mr:1115-secundus-fidentianus-et-varicus": {
    "method": "same-day",
    "score": 0.966
   },
@@ -10525,7 +10525,7 @@
    "method": "same-day",
    "score": 0.882
   },
-  "mr:1126-faustus-et-socii": {
+  "mr:1126-faustus-dius-et-ammonius": {
    "method": "same-day",
    "score": 0.878
   },
@@ -10677,7 +10677,7 @@
    "method": "same-day",
    "score": 0.687
   },
-  "mr:1201-lucius-et-socii": {
+  "mr:1201-lucius-rogatus-cassianus-et-candida": {
    "method": "same-day",
    "score": 0.881
   },
@@ -11241,7 +11241,7 @@
    "method": "same-day",
    "score": 0.729
   },
-  "mr:1219-cyriacus-et-socii": {
+  "mr:1219-cyriacus-et-paulillus": {
    "method": "same-day",
    "score": 0.977
   },
@@ -11373,7 +11373,7 @@
    "method": "same-day",
    "score": 0.95
   },
-  "mr:1224-lucianus-et-socii": {
+  "mr:1224-lucianus-tripoli-et-socii": {
    "method": "same-day",
    "score": 0.893
   },

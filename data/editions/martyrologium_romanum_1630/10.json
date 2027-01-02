@@ -4,7 +4,7 @@
   "elogia": {
    "mr:1001-remigius-remorum": "RHEMIS in Gallia S.Remigij Episcopi & confessoris, qui gentem Francorum conuertit ad Christum, Clodouêo ipsorum Rege sacro fonte baptismatis, & fidei sacramentis initiato: & cum annos plurimos in Episcopatu explesset, sanctitate & miraculorum virtute cõspicuus decessit e vita Idibus Ianuarij: eius tamen festiuitas hac die recolitur, qua sacrum ipsius corpus postea fuit translatum.",
    "mr:1001-aretas": "Romę beati Arêtę martyris, & aliorum quingentorum quatuor.",
-   "mr:1001-priscus-et-socii": "Tomis in Ponto sanctorum martyrum Prisci, Crescentis, & Euagrij.",
+   "mr:1001-priscus-tomis-et-socii": "Tomis in Ponto sanctorum martyrum Prisci, Crescentis, & Euagrij.",
    "mr:1001-verissimus-et-socii": "Vlyssipône in Lusitania sanctorum martyrum Verissimi, Maximæ & Iuliæ sororum eius, qui in persecutione Diocletiani passi sunt.",
    "mr:1001-piato-sacilinii": "Tornâci sancti Piatônis presbyteri & martyris, qui cum beato Quintîno, eiusq. socijs ab vrbe Roma in Galliam prædicationis causa perrexit, ac postea in persecutione Maximiani consummato martyrio migrauit ad Dominum.",
    "mr:1001-domninus": "Thessalonicæ S. Domnîni martyris, sub eodem Maximiano.",
@@ -144,7 +144,7 @@
   "elogia": {
    "mr:1011-tharacus-et-socii": "TARSI in Cilicia natalis sanctorum martyrum Tharaci, Probi, & Andronici, qui in persecutione Diocletiani longo tempore carceris squalore afflicti, & tertio diuersis tormentis & supplicijs examinati, in confessione Christi triumphũ gloriæ abscissis ceruicibus sunt adepti.",
    "mr:1011-nicasius-et-socii": "In pago Vilcassîno passio sãctorum martyrum Nicasij Episcopi Rhotomagensis, Quirîni presbyteri, Scubiculi diaconi, & Pientiæ virginis, sub Præside Fescennino.",
-   "mr:1011-anastasius-et-socii": "Item passio sanctorum Anastasij presbyteri, Placidi, Genesij, & sociorum.",
+   "mr:1011-anastasius-placidus-et-genesius": "Item passio sanctorum Anastasij presbyteri, Placidi, Genesij, & sociorum.",
    "mr:1011-sarmatas-thebaidis": "In Thebaide sancti Sarmatæ discipuli beati Antonij abbatis, qui a Sarracênis pro Christo necatus est.",
    "mr:1011-germanus": "Vesontione in Gallijs sancti Germâni Episcopi & martyris.",
    "mr:1011-firminus-ucetiae": "Vcetie in Gallia Narbonensi S. Firmîni Episcopi & confessoris.",
@@ -237,7 +237,7 @@
   "titulus": "Sextodecimo Kal. Nouemb. Luna.",
   "elogia": {
    "mr:1017-heron": "ANTIOCHIAE natalis sancti Herônis discipuli beati Ignatij, qui post eum factus Episcopus, viam magistri pius imitator secutus, pro commendato sibi grege amator Christi occubuit.",
-   "mr:1017-victor-et-socii": "Eodem die passio sanctorum Victoris, Alexandri, & Mariani;",
+   "mr:1017-victor-alexander-et-marianus": "Eodem die passio sanctorum Victoris, Alexandri, & Mariani;",
    "mr:1017-mamelta": "In Perside sanctæ Mameltæ martyris, quæ a cultu idolorum ad fidem angelico monitu conuersa, a Gentilibus lapidata est, & in profundum lacum demersa.",
    "mr:1017-andreas-constantinopoli": "Constantinopoli S. Andreæ Cretensis monachi, qui ob cultum sacrarum imaginum sub Constantino Copronymo sæpius verberatus, tandem amputato altero pede, reddidit spiritum.",
    "mr:1017-florentius-arausionis": "Arausicæ in Gallia sancti Florentini Episcopi, qui multis clarus virtutibus quieuit in pace.",
@@ -303,7 +303,7 @@
   "elogia": {
    "mr:1022-marcus-hierosolymitanus": "HIEROSOLYMIS beati Marci Episcopi, clarissimi & doctissimi viri, qui primus ex Gentibus Hierosolymorum ecclesiam suscepit regendam, ac nõ multo post sub Antonino Imperatore martyrij meruit palmam.",
    "mr:1022-philippus-et-hermes": "Hadrianopŏli in Thracia, natalis sanctorum martyrum Philippi Episcopi, Seuêri presbyteri, Eusebij, & Hermêtis, qui sub Iuliano Apostăta post carceres & flagella incendio cremati sunt.",
-   "mr:1022-alexander-et-socii": "Item sanctorum martyrum Alexandri Episcopi, Heraclij militis, & sociorum.",
+   "mr:1022-alexander-et-heraclius": "Item sanctorum martyrum Alexandri Episcopi, Heraclij militis, & sociorum.",
    "mr:1022-philippus-firmi": "Firmi in Picêno sancti Philippi Episcopi & martyris.",
    "mr:1022-nunilo-et-alodia": "Oscæ in Hispania sanctarum virginum Nunilônis & Alodĭæ sororum, quæ a Sarracênis ob fidei confessionem capitali sententia punîtæ, martyrium consummarunt.",
    "mr:1022-cordula": "Apud Coloniam sanctæ Cordŭlæ, quæ vna ex sodalibus sanctæ Vrsulæ, cum aliarũ supplicijs & cæde perterrita, se occultasset, eius rei pœnitens, postridie se vltro patefecit, & nouissima omnium martyrij coronam accepit.",

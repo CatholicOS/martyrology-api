@@ -90,7 +90,7 @@
   "titulus": "Sexto Idus Februarij. Luna.",
   "elogia": {
    "mr:0208-paulus-et-socii": "ROMAE sanctorum martyrum Pauli, Lucij, & Cyriaci.",
-   "mr:0208-dionysius-et-socii": "In Armenia Minori natalis sanctorum martyrum Dionysij, Aemiliani, & Sebastiani.",
+   "mr:0208-dionysius-aemilianus-et-sebastianus": "In Armenia Minori natalis sanctorum martyrum Dionysij, Aemiliani, & Sebastiani.",
    "mr:0208-cointha-alexandriae": "Alexandriæ passio sanctæ Cointhæ martyris, Sub Decio Imperatore: quam Pagani correptam, ad idôla perducentes, adorare cogebant; quod cum illa execrans recusaret, pedes eius vinculis innectentes, & eam per plateas ciuitatis trahentes, horrendo supplicio discerpserunt.",
    "mr:0208-martyres-monachi-dii-constantinopolitani": "Constantinopoli natalis sanctorum martyrum monachorum monasterij Dij, qui ob defensionem fidei Catholicæ, cum ferrent litteras sancti Felicis Papæ aduersus Acacium, dirissime cæsi sunt.",
    "mr:0208-martyres-persidis": "In Perside commemoratio sanctorum martyrum, qui sub Cabade Rege Persarum ob Christianam fidem diuersis supplicijs necati sunt.",
@@ -104,7 +104,7 @@
   "titulus": "Quinto Idus Februarij. Luna.",
   "elogia": {
    "mr:0209-apollonia-alexandriae": "ALEXANDRIAE natalis sanctæ Apolloniæ virginis, cui persecutores sub Decio dentes omnes primum excusserunt: deinde constructo ac succenso rogo, cum comminarent viuam se eam incensuros, nisi cum eis impia verba proferret; illa paululum intra semetipsam deliberans, repente se de manibus impiorum proripuit, & in ignem, quem parauerant, maiori sancti Spiritus flamma intus accensa, sponte prosiliuit, ita vt perterrerentur etiam ipsi crudelitatis auctores, quod promptior inuenta esset ad mortem femina, quam persecutor ad pœnam.",
-   "mr:0209-alexander-et-socii": "Romæ passio sanctorum martyrum Alexandri, & aliorum trigintaocto coronatorum.",
+   "mr:0209-alexander-romae-et-socii": "Romæ passio sanctorum martyrum Alexandri, & aliorum trigintaocto coronatorum.",
    "mr:0209-ammonius-et-alexander": "Soli in Cypro sanctorum martyrum Ammonij & Alexandri.",
    "mr:0209-nicephorus": "Antiochiæ S. Nicephôri martyris, qui sub Valeriano Imperatore capite cæsus, martyrij coronã accepit.",
    "mr:0209-primus-et-donatus": "In Africa in castello Lemelẽse sanctorũ martyrum Primi & Donati diaconorum, qui cùm altare in ecclesia tutarentur, a Donatistis occisi sunt.",
@@ -131,7 +131,7 @@
   "elogia": {
    "mr:0211-saturninus-et-socii": "IN Africa natalis sanctorum martyrum Saturnini presbyteri, Datiui, Felicis, Ampelij, & sociorum, qui conuenientes ad Dominicum ex more celebrandum, in persecutione Diocletiani a militibus comprehensi, sub Anolino Proconsule passi sunt.",
    "mr:0211-plurimi-martyres-numidiae": "In Numidia commemoratio plurimorum sanctorum martyrum, qui in eadem persecutione comprehensi, cum iuxta Imperatoris edictum diuinas scripturas tradere noluissent, grauissimis excruciati supplicijs, occisi sunt.",
-   "mr:0211-lucius-et-socii": "Hadrianopoli sanctorum martyrum Lucij Episcopi, & sociorum eius; qui sub Constantio ab Arianis multa perpessus, in vinculis martyrium consummauit: ceteri vero nobiliores ciuium, cum Arianos in Sardicensi Concilio tunc damnatos recipere noluissent, a Philagrio Comite capitalem sententiam exceperunt.",
+   "mr:0211-lucius-hadrianopoli-et-socii": "Hadrianopoli sanctorum martyrum Lucij Episcopi, & sociorum eius; qui sub Constantio ab Arianis multa perpessus, in vinculis martyrium consummauit: ceteri vero nobiliores ciuium, cum Arianos in Sardicensi Concilio tunc damnatos recipere noluissent, a Philagrio Comite capitalem sententiam exceperunt.",
    "mr:0211-desiderius": "Lugduni sancti Desiderij Episcopi Viennensis & martyris.",
    "mr:0211-calocerus": "Rauennæ sancti Caloceri Episcopi & confessoris.",
    "mr:0211-lazarus-mediolani": "Mediolani sancti Lazari Episcopi.",
@@ -175,7 +175,7 @@
    "mr:0214-valentinus-romae": "ROMAE via Flaminia natalis beati Valentîni, presbyteri & martyris, qui post multa sanitatum & doctrinæ insignia fustibus cæsus & decollatus est sub Claudio Cæsare.",
    "mr:0214-vitalis-spoleti": "Item Romæ sanctorum martyrum Vitalis, Felicŭlæ, & Zenônis.",
    "mr:0214-valentinus-interamnae": "Interamnæ sancti Valentini Episcopi & martyris, qui post diutinam cædem custodiæ mancipatus, cum superari non posset, mediæ noctis silentio eiectus de carcere, decollatus est iussu Placidi vrbis pręfecti.",
-   "mr:0214-proculus-et-socii": "Ibîdem SS. Procŭli, Ephêbi, & Apollonij martyrum, qui cum ad corpus sancti Valentini vigilias agerent, iussu Leontij Consularis comprehensi, gladio cæsi sunt.",
+   "mr:0214-proculus-interamnae-et-socii": "Ibîdem SS. Procŭli, Ephêbi, & Apollonij martyrum, qui cum ad corpus sancti Valentini vigilias agerent, iussu Leontij Consularis comprehensi, gladio cæsi sunt.",
    "mr:0214-bassianus-et-socii": "Alexandriæ sanctorum martyrum Bassi, Antonij, & Protolici, qui demersi sunt in mare.",
    "mr:0214-cyrio-et-socii": "Item SS. martyrum Cyriônis presbyteri, Bassiâni lectoris, Agathônis exorcistæ, & Moysis, qui omnes igne combusti euolauerunt ad cælum.",
    "mr:0214-dionysius-et-ammonius": "Ibidem sanctorum Dionysij & Ammonij decollatorum.",
@@ -229,8 +229,8 @@
   "titulus": "Duodecimo Kal. Martij. Luna.",
   "elogia": {
    "mr:0218-simeon-hierosolymorum": "HIEROSOLYMIS natalis B. Simeonis Episcopi & martyris, qui filius Cleophæ, & propinquus Saluatoris secundum carnem fuisse traditur. Hic Hierosolymorum Episcopus post Iacôbum fratrem Domini ordinatus ordinatus in persecutione Traiani multis supplicijs affectus, martyrio consummatus est, omnibus qui aderant, & iudice ipso mirantibus, vt centum viginti annorum senex crucis supplicium fortiter constanterq. pertulisset.",
-   "mr:0218-maximus-et-socii": "Apud Ostia Tiberîna sanctorum martyrum Maximi & Claudij fratrum, & Præpedignæ vxoris Claudij, cum duobus filijs Alexandro & Cutĭa: qui cum essent præclarissimi generis, iubente Diocletiano, tenti sunt, atque in exilium deportati, deinde incendio concremati odoriferum martyrij sacrificium Deo ipsi obtulerunt; quorum reliquiæ in flumen proiectæ, & a Christianis perquisitæ, iuxta eamdem ciuitatem sepultæ sunt.",
-   "mr:0218-lucius-et-socii": "In Africa sanctorum martyrũ Lucij, Siluâni, Rutŭli, Classĭci, Secundîni, Fructŭli, & Maximi.",
+   "mr:0218-maximus-ostiae-et-socii": "Apud Ostia Tiberîna sanctorum martyrum Maximi & Claudij fratrum, & Præpedignæ vxoris Claudij, cum duobus filijs Alexandro & Cutĭa: qui cum essent præclarissimi generis, iubente Diocletiano, tenti sunt, atque in exilium deportati, deinde incendio concremati odoriferum martyrij sacrificium Deo ipsi obtulerunt; quorum reliquiæ in flumen proiectæ, & a Christianis perquisitæ, iuxta eamdem ciuitatem sepultæ sunt.",
+   "mr:0218-lucius-africae-et-socii": "In Africa sanctorum martyrũ Lucij, Siluâni, Rutŭli, Classĭci, Secundîni, Fructŭli, & Maximi.",
    "mr:0218-flavianus-constantinopolitanus": "Constãtinopoli sancti Flauiâni Episcopi, qui cum fidem Catholicam Ephĕsi propugnaret, ab impij Dioscŏri factione pugnis & calcibus percussus, atque in exilium actus, post triduum vitam finiuit.",
    "mr:0218-helladius-toletanus": "Tolêti sancti Helladij Episcopi & confessoris."
   },
@@ -351,7 +351,7 @@
  "27": {
   "titulus": "Tertio Kalend. Martij. Luna.",
   "elogia": {
-   "mr:0227-alexander-et-socii": "ROMAE natalis sanctorum martyrum Alexandri, Abundij, Antigŏni, & Fortunati.",
+   "mr:0227-alexander-abundius-antigonus-et-fortunatus": "ROMAE natalis sanctorum martyrum Alexandri, Abundij, Antigŏni, & Fortunati.",
    "mr:0227-iulianus-et-eunus": "Alexandriæ passio sancti Iuliani martyris: qui cùm ita podâgra constrictus esset, vt neque incedere, neque stare posset; vna cum duobus famulis, qui eum in sella gestabant, Iudici offertur; quorum alter fidem negauit, alter nomine Eunus cum Iuliano in confessione Christi perdûrans, ambo simul camelis impositi, per totam vrbem circumduci iubentur, & flagris laniari, ac tandem inceso rogo, hinc inde spectante populo, combûri.",
    "mr:0227-besas-alexandriae": "Ibidem sancti Besæ militis, qui cum insultantes in prædictos martyres cohibêret, delatus ad Iudicem, pro fide constanter agens, capite truncatus est.",
    "mr:0227-leander-hispali": "Hispâli in Hispania natalis sancti Leandri eiusdem ciuitatis Episcopi, cuius prædicatione & industria Visigothorum gens, adiuuante Reccarêdo eorum Rege, ab Ariana impietate ad Catholicam fidem conuersa est.",

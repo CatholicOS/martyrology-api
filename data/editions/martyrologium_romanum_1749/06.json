@@ -188,7 +188,7 @@
  "14": {
   "titulus": "14 Junii Decimo octavo Kalendas Julii. xj. B",
   "elogia": {
-   "mr:0614-basilius-magnus": "Sancti Basilii, cognomento Magni, Confessoris et Ecclesiae Doctoris, qui Kalendis Januarii obdormivit in Domino, sed hac die potissimum colitur, qua Caesariensis in Cappadocia Episcopus ordinatus est.",
+   "mr:0614-ordinatio-basilii-magni": "Sancti Basilii, cognomento Magni, Confessoris et Ecclesiae Doctoris, qui Kalendis Januarii obdormivit in Domino, sed hac die potissimum colitur, qua Caesariensis in Cappadocia Episcopus ordinatus est.",
    "mr:0614-elisaeus-propheta": "Samariae, in Palaestina, sancti Elisei Prophetae, cujus sepulcrum, ubi et Propheta quiescit Abdias, a daemonibus perhorresci sanctus Hieronymus scribit.",
    "mr:0614-marcianus-syracusis": "Syracusis, in Sicilia, sancti Marciani Episcopi, qui, a beato Petro Apostolo ordinatus Episcopus, ibidem, post Evangelii praedicationem a Judaeis occisus est.",
    "mr:0614-anastasius-et-socii": "Cordubae, in Hispania, sanctorum Martyrum Anastasii Presbyteri, Felicis Monachi, et Dignae Virginis.",
@@ -335,7 +335,7 @@
   "elogia": {
    "mr:0624-ioannes-baptista": "Nativitas sancti Joannis Baptistae, Praecursoris Domini, ac sanctorum Zachariae et Elisabeth filii, qui Spiritu Sancto repletus est adhuc in utero matris suae.",
    "mr:0624-plurimi-martyres-romae": "Romae commemoratio sanctorum plurimorum Martyrum, qui a Nerone Imperatore, ut a se incensae Urbis odium averteret, calumniose accusati, diverso mortis genere jussi sunt saevissime interfici. Horum siquidem alii, ferarum tergis contecti, laniatibus canum expositi sunt; alii crucibus affixi; aliique incendio traditi, ut, ubi defecisset dies, in usum nocturni luminis deservirent. Erant hi omnes Apostolorum discipuli, et primitiae Martyrum, quas Romana Ecclesia, fertilis ager Martyrum, ante Apostolorum necem transmisit ad Dominum.",
-   "mr:0624-faustus-et-socii": "Item Romae sanctorum Martyrum Fausti et aliorum viginti trium.",
+   "mr:0624-faustus-romae-et-socii": "Item Romae sanctorum Martyrum Fausti et aliorum viginti trium.",
    "mr:0624-rumoldus-mechliniae": "Mechliniae, in Brabantia, passio sancti Rumoldi, Episcopi Dublinensis et Martyris, e Scotorum Rege progeniti.",
    "mr:0624-orentius-et-socii": "Satalis, in Armenia, sanctorum Martyrum septem fratrum, scilicet Orentii, Herois, Pharnacii, Firmini, Firmi, Cyriaci et Longini militum; qui a Maximiano Imperatore, eo quod Christiani essent, cingulo militari privati sunt, et, ab invicem separati atque in diversa loca abducti, in doloribus et aerumnis positi, quieverunt in Domino.",
    "mr:0624-agoardus-et-agilbertus": "In vico Christolio, in territorio Parisiensi, passio sanctorum Martyrum Agoardi et Agliberti, cum aliis innumeris promiscui sexus.",
