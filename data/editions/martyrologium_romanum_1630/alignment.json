@@ -841,7 +841,7 @@
    "method": "same-day",
    "score": 0.957
   },
-  "mr:0128-martyres-alexandriae": {
+  "mr:0128-plurimi-martyres-alexandriae-ab-arianis": {
    "method": "same-day",
    "score": 0.953
   },
@@ -2233,7 +2233,7 @@
    "method": "same-day",
    "score": 0.956
   },
-  "mr:0317-plurimi-martyres-alexandriae": {
+  "mr:0317-plurimi-martyres-alexandriae-sub-theodosio": {
    "method": "same-day",
    "score": 0.964
   },
@@ -4217,7 +4217,7 @@
    "method": "same-day",
    "score": 0.833
   },
-  "mr:0521-martyres-alexandriae": {
+  "mr:0521-martyres-alexandriae-sub-constantio": {
    "method": "same-day",
    "score": 0.926
   },
@@ -5861,7 +5861,7 @@
    "method": "same-day",
    "score": 0.954
   },
-  "mr:0713-serapion-alexandriae": {
+  "mr:0713-serapion-alexandriae-sub-severo": {
    "method": "same-day",
    "score": 0.979
   },
@@ -6781,7 +6781,7 @@
    "method": "same-day",
    "score": 0.96
   },
-  "mr:0810-martyres-alexandriae": {
+  "mr:0810-martyres-alexandriae-sub-valeriano": {
    "method": "same-day",
    "score": 0.937
   },
@@ -9577,7 +9577,7 @@
    "method": "same-day",
    "score": 0.83
   },
-  "mr:1030-martyres-alexandriae": {
+  "mr:1030-martyres-alexandriae-sub-decio": {
    "method": "same-day",
    "score": 0.974
   },
@@ -10149,7 +10149,7 @@
    "method": "same-day",
    "score": 0.931
   },
-  "mr:1114-serapion-alexandriae": {
+  "mr:1114-serapion-alexandriae-sub-decio": {
    "method": "same-day",
    "score": 0.864
   },
