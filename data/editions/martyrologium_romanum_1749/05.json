@@ -83,7 +83,7 @@
  "6": {
   "titulus": "6 Maji Pridie Nonas Maji. vij. A",
   "elogia": {
-   "mr:0506-ioannes-apostolus-et-evangelista": "Romae sancti Joannis, Apostoli et Evangelistae, ante Portam Latinam; qui, ab Epheso, jussu Domitiani, vinctus Romam est perductus, et, judicante Senatu, ante eamdem portam in olei ferventis dolium missus, exivit inde purior et vegetior quam intravit.",
+   "mr:0506-ioannes-ante-portam-latinam": "Romae sancti Joannis, Apostoli et Evangelistae, ante Portam Latinam; qui, ab Epheso, jussu Domitiani, vinctus Romam est perductus, et, judicante Senatu, ante eamdem portam in olei ferventis dolium missus, exivit inde purior et vegetior quam intravit.",
    "mr:0506-ioannes-damascenus": "Damasci natalis beati Joannis Damasceni, Presbyteri, Confessoris et Ecclesiae Doctoris, doctrina et sanctitate celebris. Hic, pro cultu sanctarum Imaginum, verbo et scriptis adversus Leonem Isauricum strenue decertavit; cujus Imperatoris ob calumnias cum ipsi Joanni dextera manus a Saracenorum Principe amputata esset, idem, beatae Mariae Virgini, cujus Imagines defenderat, se commendans, protinus dexteram integram sanamque recepit. Ejus autem festivitas sexto Kalendas Aprilis celebratur.",
    "mr:0506-lucius-cyrenaeus": "Cyrene, in Libya, sancti Lucii Episcopi, quem in Actibus Apostolorum sanctus Lucas commemorat.",
    "mr:0506-evodius": "Antiochiae sancti Evodii, qui (ut beatus Ignatius ad Antiochenses scribit), primus ibidem a sancto Petro Apostolo ordinatus Episcopus, glorioso martyrio vitam finivit.",
@@ -154,7 +154,7 @@
    "mr:0510-dioscorides-myrae": "Smyrnae sancti Dioscoridis Martyris.",
    "mr:0510-cataldus-tarenti": "Apud Tarentum sancti Cataldi Episcopi, miraculis clari.",
    "mr:0510-isidorus-agricola": "Matriti sancti Isidori Agricolae, quem, miraculis clarum, Gregorius Papa Decimus quintus, una cum sanctis Ignatio, Francisco Xaverio, Teresia et Philippo Nerio, in Sanctorum numerum retulit.",
-   "mr:0510-nazarius-et-celsus": "Mediolani Inventio sanctorum Martyrum Nazarii et Celsi, in qua beatus Ambrosius Episcopus corpus sancti Nazarii recenti adhuc sanguine conspersum reperit, atque ad Basilicam Apostolorum transtulit, una cum corpore beati Celsi pueri, quem idem ipse Nazarius nutrierat, et Anolinus, in Neronis persecutione, simul cum eo feriri gladio jusserat quinto Kalendas Augusti; quo die festivitas gloriosi eorum martyrii celebratur."
+   "mr:0510-inventio-nazarii-et-celsi": "Mediolani Inventio sanctorum Martyrum Nazarii et Celsi, in qua beatus Ambrosius Episcopus corpus sancti Nazarii recenti adhuc sanguine conspersum reperit, atque ad Basilicam Apostolorum transtulit, una cum corpore beati Celsi pueri, quem idem ipse Nazarius nutrierat, et Anolinus, in Neronis persecutione, simul cum eo feriri gladio jusserat quinto Kalendas Augusti; quo die festivitas gloriosi eorum martyrii celebratur."
   },
   "conclusio": "Et alibi aliorum plurimorum sanctorum Martyrum et Confessorum, atque sanctarum Virginum. R. Deo gratias."
  },
@@ -164,9 +164,9 @@
    "mr:0511-philippus-et-iacobus-apostoli": "Natalis beatorum Philippi et Jacobi Apostolorum. Ex his Philippus, cum omnem fere Scythiam ad Christi fidem convertisset, tandem apud Hierapolim, Asiae civitatem, cruci affixus et lapidibus obrutus, glorioso fine quievit; Jacobus vero, qui et frater Domini legitur et primus Hierosolymorum Episcopus, e pinna Templi praecipitatus, confractis inde cruribus, ac fullonis fuste in cerebro percussus, interiit, ibique, non longe a Templo sepultus est.",
    "mr:0511-anthimus-romae": "Romae, via Salaria, item natalis beati Anthimi Presbyteri, qui, post virtutum et praedicationis insignia, in persecutione Diocletiani, in Tiberim praecipitatus, et ab Angelo exinde ereptus, oratorio proprio restitutus est; deinde, capite punitus, victor migravit ad caelos.",
    "mr:0511-evellius": "Ibidem sancti Evellii Martyris, qui, cum esset de familia Neronis, ad passionem sancti Torpetis in Christum credidit, pro quo et decollatus est.",
-   "mr:0511-maximus-et-socii": "Item Romae sanctorum Martyrum Maximi, Bassi et Fabii; qui sub Diocletiano, via Salaria, caesi sunt.",
+   "mr:0511-maximus-bassus-et-fabius": "Item Romae sanctorum Martyrum Maximi, Bassi et Fabii; qui sub Diocletiano, via Salaria, caesi sunt.",
    "mr:0511-sisinius-et-socii": "Auximi, in Piceno, sanctorum Martyrum Sisinii Diaconi, Diocletii et Florentii, discipulorum sancti Anthimi Presbyteri; qui, sub Diocletiano, lapidibus obruti, martyrium compleverunt.",
-   "mr:0511-anastasius-et-socii": "Camerini sanctorum Martyrum Anastasii et Sociorum; qui, in persecutione Decii, sub Antiocho Praeside, caesi sunt.",
+   "mr:0511-anastasius-camerini-et-socii": "Camerini sanctorum Martyrum Anastasii et Sociorum; qui, in persecutione Decii, sub Antiocho Praeside, caesi sunt.",
    "mr:0511-gengulfus-varennarum": "Varennis, in Gallia, sancti Gangulphi Martyris.",
    "mr:0511-mamertus-viennae": "Viennae, in Gallia, sancti Mamerti Episcopi, qui, ob imminentem cladem, solemnes ante Ascensionem Domini triduanas in ea urbe Litanias instituit; quem ritum postea universalis Ecclesia recipiens comprobavit.",
    "mr:0511-maiolus-cluniacensis": "Apud Silviniacum, in Gallia, depositio sancti Majoli, Abbatis Cluniacensis, cujus vita sanctis meritis fuit praeclara.",

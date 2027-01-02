@@ -9,7 +9,7 @@
    "mr:0801-bonus-et-socii": "Romae, via Latina, sanctorum Martyrum Boni Presbyteri, Fausti et Mauri, cum aliis novem; qui in Actis sancti Stephani Papae describuntur.",
    "mr:0801-fides-et-socii": "Item Romae passio sanctarum Virginum Fidei, Spei et Caritatis, e sancta Sophia matre progenitarum, quae, sub Hadriano Principe, martyrii coronam adeptae sunt.",
    "mr:0801-cyrillus-et-socii": "Philadelphiae, in Arabia, sanctorum Martyrum Cyrilli, Aquilae, Petri, Domitiani, Rufi et Menandri, una die coronatorum.",
-   "mr:0801-leontius-et-socii": "Perge, in Pamphylia, sanctorum Martyrum Leontii, Attii, Alexandri, et aliorum sex agricolarum; qui, in persecutione Diocletiani, sub Flaviano Praeside, decollati sunt.",
+   "mr:0801-leontius-pergae-et-socii": "Perge, in Pamphylia, sanctorum Martyrum Leontii, Attii, Alexandri, et aliorum sex agricolarum; qui, in persecutione Diocletiani, sub Flaviano Praeside, decollati sunt.",
    "mr:0801-felix-gerundae": "Gerundae, in Hispania, natalis sancti Felicis Martyris, qui, post diversa tormentorum genera, a Daciano tamdiu jussus est laniari, donec invictum Christo spiritum redderet.",
    "mr:0801-iustinus": "In territorio Parisiensi sancti Justini Martyris.",
    "mr:0801-verus": "Viennae, in Gallia, sancti Veri Episcopi.",
@@ -140,7 +140,7 @@
    "mr:0810-centum-sexaginta-quinque-milites-romae": "Romae passio sanctorum centum sexaginta quinque militum Martyrum, sub Aureliano Imperatore.",
    "mr:0810-martyres-alexandriae-sub-valeriano": "Alexandriae commemoratio sanctorum Martyrum, qui, in persecutione Valeriani, sub Praeside Aemiliano, diversis exquisitisque tormentis diutius cruciati, vario mortis genere coronam martyrii sunt adepti.",
    "mr:0810-asteria": "Bergomi sanctae Asteriae, Virginis et Martyris, in persecutione Diocletiani et Maximiani Imperatorum.",
-   "mr:0810-bassa-et-socii": "Carthagine sanctarum Virginum et Martyrum Bassae, Paulae et Agathonicae.",
+   "mr:0810-bassa-paula-et-agathonica": "Carthagine sanctarum Virginum et Martyrum Bassae, Paulae et Agathonicae.",
    "mr:0810-deusdedit": "Romae sancti Deusdedit Confessoris, qui quod in hebdomada manibus suis operando lucrabatur, die sabbati pauperibus erogabat."
   },
   "conclusio": "Et alibi aliorum plurimorum sanctorum Martyrum et Confessorum, atque sanctarum Virginum. R. Deo gratias."
@@ -394,7 +394,7 @@
    "mr:0826-irenaeus-et-abundius": "Romae sanctorum Martyrum Irenaei et Abundii, qui, in persecutione Valeriani, eo quod corpus beatae Concordiae, in cloacam projectum, levaverant, in eamdem cloacam demersi fuerunt; quorum corpora, a Justino Presbytero inde extracta, in crypta, juxta beatum Laurentium, sepulta sunt.",
    "mr:0826-secundus": "Apud Albintimelium, Liguriae civitatem, sancti Secundi Martyris, viri spectabilis et Ducis ex legione Thebaeorum.",
    "mr:0826-alexander-bergomi": "Bergomi sancti Alexandri Martyris, qui, et ipse unus ex eadem legione, cum nomen Domini Jesu Christi constantissime fateretur, capitis abscissione martyrium complevit.",
-   "mr:0826-simplicius-et-socii": "Apud Marsos sanctorum Simplicii, et ejus filiorum Constantii et Victoriani, qui, sub Antonino Imperatore, varie primum excruciati, tum demum, securis ictu percussi, martyrii coronam adepti sunt.",
+   "mr:0826-simplicius-constantius-et-victorianus": "Apud Marsos sanctorum Simplicii, et ejus filiorum Constantii et Victoriani, qui, sub Antonino Imperatore, varie primum excruciati, tum demum, securis ictu percussi, martyrii coronam adepti sunt.",
    "mr:0826-hadrianus": "Nicomediae passio sancti Hadriani, e Probo Caesare progeniti, qui, Licinio persecutionem in Christianos commotam exprobrans, ab eodem jussus est occidi. Ipsius corpus Domitius, Byzantii Episcopus, ejus patruus, in ipsius civitatis suburbio cui nomen Argyropolis, sepelivit.",
    "mr:0826-victor-caesareae": "In Hispania sancti Victoris Martyris, qui pro Christi fide, a Mauris occisus, martyrii corona donatus est.",
    "mr:0826-rufinus": "Capuae sancti Rufini, Episcopi et Confessoris.",

@@ -79,7 +79,7 @@
  "6": {
   "titulus": "Pridie Nonas Maij. Luna.",
   "elogia": {
-   "mr:0506-ioannes-apostolus-et-evangelista": "ROMAE S. Ioannis ante portam Latinam, qui ab Ephĕso iussu Domitiani vinctus Romam perductus, & iudicante Senatu, ante eamdem portam in olei feruentis dolium missus, purior, & vegetior inde exijt, quam intrauit.",
+   "mr:0506-ioannes-ante-portam-latinam": "ROMAE S. Ioannis ante portam Latinam, qui ab Ephĕso iussu Domitiani vinctus Romam perductus, & iudicante Senatu, ante eamdem portam in olei feruentis dolium missus, purior, & vegetior inde exijt, quam intrauit.",
    "mr:0506-evodius": "Antiochiæ S. Euodij, qui (vt B. Ignatius ad Antiochenses scribit) primus ibidem a S. Petro Apostolo ordinatus Episc., glorioso martyrio vitam finiuit.",
    "mr:0506-lucius-cyrenaeus": "Cyrênæ sancti Lucij Episcopi, quem in Actibus Apostolorum sanctus Lucas commemorat.",
    "mr:0506-heliodorus-et-venustus": "In Africa sanctorum martyrum Heliodôri & Venusti, cum alijs septuagintaquinque.",
@@ -142,7 +142,7 @@
    "mr:0510-alphius-et-socii": "Apud Leontînos in Sicilia sanctorum martyrum Alphij, Philadelphi, & Cyrîni.",
    "mr:0510-dioscorides-myrae": "Smyrnæ sancti Dioscoridis martyris.",
    "mr:0510-cataldus-tarenti": "Apud Tarentum sancti Cataldi Episcopi miraculis clari.",
-   "mr:0510-nazarius-et-celsus": "Mediolani Inuentio sanctorum martyrum Nazarij & Celsi, quando beatus Ambrosius Episcopus sancti Nazarij corpus recenti adhuc sanguine conspersum reperit, atque ad basilicam Apostolorum transtulit, vna cum corpore beati Celsi pueri, quem idem ipse nutrierat, & Anolînus in Neronis persecutione simul cum eo gladio feriri iusserat quarto kalendas Augusti, quo die festiuitas eorum martyrij celebratur.",
+   "mr:0510-inventio-nazarii-et-celsi": "Mediolani Inuentio sanctorum martyrum Nazarij & Celsi, quando beatus Ambrosius Episcopus sancti Nazarij corpus recenti adhuc sanguine conspersum reperit, atque ad basilicam Apostolorum transtulit, vna cum corpore beati Celsi pueri, quem idem ipse nutrierat, & Anolînus in Neronis persecutione simul cum eo gladio feriri iusserat quarto kalendas Augusti, quo die festiuitas eorum martyrij celebratur.",
    "mr:0510-isidorus-agricola": "Matrîti S. Isidori Agricolæ, quem miraculis clarum Gregorius XV. vna cum SS. Ignatio, Francisco, Teresia, & Philippo in Sanctorum numerum retulit."
   },
   "conclusio": "Et alibi aliorum plurimorum sanctorum Martyrum, & Confessorum, atque sanctarum Virginum. ℟. Deo gratias."
@@ -152,8 +152,8 @@
   "elogia": {
    "mr:0511-anthimus-romae": "ROMAE via Salaria natalis beati Anthimi presbyteri, qui post virtutum & prædicationis insignia, in persecutione Diocletiani in Tiberim præcipitatus, & ab Angelo exinde ereptus, oratorio proprio restitutus est: deinde capite punitus, victor migrauit ad cælos.",
    "mr:0511-evellius": "Eodem die S. Euellij martyris, qui cum esset de familia Neronis, ad passionem S. Torpetis in Christum credidit, pro quo & decollatus est.",
-   "mr:0511-maximus-et-socii": "Item Romæ SS. martyrum Maximi, Bassi, & Fabij, qui sub Diocletiano via Salaria cæsi sunt.",
-   "mr:0511-anastasius-et-socii": "Camerini sanctorum martyrum Anastasij & sociorum, qui in persecutione Decij sub Antiocho præside cæsi sunt.",
+   "mr:0511-maximus-bassus-et-fabius": "Item Romæ SS. martyrum Maximi, Bassi, & Fabij, qui sub Diocletiano via Salaria cæsi sunt.",
+   "mr:0511-anastasius-camerini-et-socii": "Camerini sanctorum martyrum Anastasij & sociorum, qui in persecutione Decij sub Antiocho præside cæsi sunt.",
    "mr:0511-sisinius-et-socii": "Auximi in Piceno sanctorum martyrum Sisinij diaconi, Diocletij, & Florentij discipulorum S. Anthimi presbyteri, qui sub Diocletiano lapidibus obruti, martyrium compleuerunt.",
    "mr:0511-gengulfus-varennarum": "Varennis S. Gangulphi martyris.",
    "mr:0511-mamertus-viennae": "Viennæ sancti Mamerti Episcopi, qui ob imminentem cladem solemnes ante Ascensionẽ Domini triduanas Litanias in ea vrbe instituit: quem ritum postea vniuersalis Ecclesia recipiens comprobauit.",

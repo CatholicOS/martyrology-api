@@ -2985,7 +2985,7 @@
    "method": "coined-deprecated",
    "score": null
   },
-  "mr:0511-maximus-et-socii": {
+  "mr:0511-maximus-bassus-et-fabius": {
    "method": "override",
    "score": null
   },
@@ -6805,7 +6805,7 @@
    "method": "override",
    "score": null
   },
-  "mr:1017-victor-et-socii": {
+  "mr:1017-victor-alexander-et-marianus": {
    "method": "override",
    "score": null
   },
@@ -7565,7 +7565,7 @@
    "method": "same-day",
    "score": 2.3
   },
-  "mr:1115-secundus-et-socii": {
+  "mr:1115-secundus-fidentianus-et-varicus": {
    "method": "override",
    "score": null
   },
@@ -8577,7 +8577,7 @@
    "method": "coined-deprecated",
    "score": null
   },
-  "mr:0104-priscus-et-socii": {
+  "mr:0104-priscus-romae-et-socii": {
    "method": "coined-deprecated",
    "score": null
   },
@@ -8609,7 +8609,7 @@
    "method": "coined-deprecated",
    "score": null
   },
-  "mr:0122-vincentius-et-socii": {
+  "mr:0122-vincentius-ebroduni-et-socii": {
    "method": "coined-deprecated",
    "score": null
   },
@@ -8653,7 +8653,7 @@
    "method": "coined-deprecated",
    "score": null
   },
-  "mr:0208-dionysius-et-socii": {
+  "mr:0208-dionysius-aemilianus-et-sebastianus": {
    "method": "coined-deprecated",
    "score": null
   },
@@ -8669,7 +8669,7 @@
    "method": "coined-deprecated",
    "score": null
   },
-  "mr:0214-proculus-et-socii": {
+  "mr:0214-proculus-interamnae-et-socii": {
    "method": "coined-deprecated",
    "score": null
   },
@@ -8681,11 +8681,11 @@
    "method": "coined-deprecated",
    "score": null
   },
-  "mr:0218-maximus-et-socii": {
+  "mr:0218-maximus-ostiae-et-socii": {
    "method": "coined-deprecated",
    "score": null
   },
-  "mr:0218-lucius-et-socii": {
+  "mr:0218-lucius-africae-et-socii": {
    "method": "coined-deprecated",
    "score": null
   },
@@ -8709,7 +8709,7 @@
    "method": "coined-deprecated",
    "score": null
   },
-  "mr:0227-alexander-et-socii": {
+  "mr:0227-alexander-abundius-antigonus-et-fortunatus": {
    "method": "coined-deprecated",
    "score": null
   },
@@ -8725,7 +8725,7 @@
    "method": "coined-deprecated",
    "score": null
   },
-  "mr:0302-lucius-et-socii": {
+  "mr:0302-lucius-absalon-et-lorgius": {
    "method": "coined-deprecated",
    "score": null
   },
@@ -8801,7 +8801,7 @@
    "method": "coined-deprecated",
    "score": null
   },
-  "mr:0420-victor-et-socii": {
+  "mr:0420-victor-nicomediae-et-socii": {
    "method": "coined-deprecated",
    "score": null
   },
@@ -8849,7 +8849,7 @@
    "method": "coined-deprecated",
    "score": null
   },
-  "mr:0510-nazarius-et-celsus": {
+  "mr:0510-inventio-nazarii-et-celsi": {
    "method": "coined-deprecated",
    "score": null
   },
@@ -9033,7 +9033,7 @@
    "method": "coined-deprecated",
    "score": null
   },
-  "mr:0801-leontius-et-socii": {
+  "mr:0801-leontius-pergae-et-socii": {
    "method": "coined-deprecated",
    "score": null
   },
@@ -9061,7 +9061,7 @@
    "method": "coined-deprecated",
    "score": null
   },
-  "mr:0810-bassa-et-socii": {
+  "mr:0810-bassa-paula-et-agathonica": {
    "method": "override",
    "score": null
   },
@@ -9125,7 +9125,7 @@
    "method": "coined-deprecated",
    "score": null
   },
-  "mr:0904-theodorus-et-socii": {
+  "mr:0904-theodorus-oceanus-ammianus-et-iulianus": {
    "method": "coined-deprecated",
    "score": null
   },
@@ -9133,7 +9133,7 @@
    "method": "coined-deprecated",
    "score": null
   },
-  "mr:0908-ammon-et-socii": {
+  "mr:0908-ammon-theophilus-et-neoterius": {
    "method": "coined-deprecated",
    "score": null
   },
@@ -9169,7 +9169,7 @@
    "method": "coined-deprecated",
    "score": null
   },
-  "mr:0915-maximus-et-socii": {
+  "mr:0915-maximus-hadrianopoli-et-socii": {
    "method": "coined-deprecated",
    "score": null
   },
@@ -9213,7 +9213,7 @@
    "method": "same-day",
    "score": 3.0
   },
-  "mr:1001-priscus-et-socii": {
+  "mr:1001-priscus-tomis-et-socii": {
    "method": "coined-deprecated",
    "score": null
   },
@@ -9317,7 +9317,7 @@
    "method": "coined-deprecated",
    "score": null
   },
-  "mr:1126-faustus-et-socii": {
+  "mr:1126-faustus-dius-et-ammonius": {
    "method": "coined-deprecated",
    "score": null
   },
@@ -9381,7 +9381,7 @@
    "method": "coined-deprecated",
    "score": null
   },
-  "mr:1219-cyriacus-et-socii": {
+  "mr:1219-cyriacus-et-paulillus": {
    "method": "coined-deprecated",
    "score": null
   },
@@ -9397,7 +9397,7 @@
    "method": "coined-deprecated",
    "score": null
   },
-  "mr:1224-lucianus-et-socii": {
+  "mr:1224-lucianus-tripoli-et-socii": {
    "method": "coined-deprecated",
    "score": null
   },
@@ -9465,7 +9465,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0209-alexander-et-socii": {
+  "mr:0209-alexander-romae-et-socii": {
    "method": "override",
    "score": null
   },
@@ -9621,7 +9621,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0724-victor-et-socii": {
+  "mr:0724-victor-emeritae-et-socii": {
    "method": "override",
    "score": null
   },
@@ -9689,7 +9689,7 @@
    "method": "override",
    "score": null
   },
-  "mr:1011-anastasius-et-socii": {
+  "mr:1011-anastasius-placidus-et-genesius": {
    "method": "override",
    "score": null
   },
@@ -9777,7 +9777,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0111-anastasius-et-socii": {
+  "mr:0111-anastasius-soractis-et-socii": {
    "method": "override",
    "score": null
   },
@@ -11225,7 +11225,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0106-martyres-africae": {
+  "mr:0106-martyres-africae-sub-severo": {
    "method": "override",
    "score": null
   },
@@ -11265,7 +11265,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0118-cathedra-petri-apostoli": {
+  "mr:0118-cathedra-petri-romae": {
    "method": "override",
    "score": null
   },
@@ -11273,7 +11273,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0128-leonides-et-socii": {
+  "mr:0128-leonides-thebaidis-et-socii": {
    "method": "override",
    "score": null
   },
@@ -11309,7 +11309,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0211-lucius-et-socii": {
+  "mr:0211-lucius-hadrianopoli-et-socii": {
    "method": "override",
    "score": null
   },
@@ -11501,7 +11501,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0331-theodulus-et-socii": {
+  "mr:0331-theodulus-africae-et-socii": {
    "method": "override",
    "score": null
   },
@@ -11525,7 +11525,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0407-cyriacus-et-socii": {
+  "mr:0407-cyriacus-nicomediae-et-socii": {
    "method": "override",
    "score": null
   },
@@ -11617,7 +11617,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0506-ioannes-apostolus-et-evangelista": {
+  "mr:0506-ioannes-ante-portam-latinam": {
    "method": "override",
    "score": null
   },
@@ -11661,7 +11661,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0511-anastasius-et-socii": {
+  "mr:0511-anastasius-camerini-et-socii": {
    "method": "override",
    "score": null
   },
@@ -11805,7 +11805,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0614-basilius-magnus": {
+  "mr:0614-ordinatio-basilii-magni": {
    "method": "override",
    "score": null
   },
@@ -11829,7 +11829,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0624-faustus-et-socii": {
+  "mr:0624-faustus-romae-et-socii": {
    "method": "override",
    "score": null
   },
@@ -12157,7 +12157,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0826-simplicius-et-socii": {
+  "mr:0826-simplicius-constantius-et-victorianus": {
    "method": "override",
    "score": null
   },
@@ -12193,7 +12193,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0901-ammon-et-socii": {
+  "mr:0901-ammon-heracleae-et-socii": {
    "method": "override",
    "score": null
   },
@@ -12229,7 +12229,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0906-faustus-et-socii": {
+  "mr:0906-faustus-et-macarius": {
    "method": "override",
    "score": null
   },
@@ -12265,7 +12265,7 @@
    "method": "override",
    "score": null
   },
-  "mr:0920-theodorus-et-socii": {
+  "mr:0920-theodorus-et-philippa": {
    "method": "override",
    "score": null
   },
@@ -12401,7 +12401,7 @@
    "method": "override",
    "score": null
   },
-  "mr:1022-alexander-et-socii": {
+  "mr:1022-alexander-et-heraclius": {
    "method": "override",
    "score": null
   },
@@ -12573,7 +12573,7 @@
    "method": "override",
    "score": null
   },
-  "mr:1201-lucius-et-socii": {
+  "mr:1201-lucius-rogatus-cassianus-et-candida": {
    "method": "override",
    "score": null
   },

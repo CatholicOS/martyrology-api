@@ -81,7 +81,7 @@
  "6": {
   "titulus": "The Sixth Day of May",
   "elogia": {
-   "mr:0506-ioannes-apostolus-et-evangelista": "At Rome, the feast of St. John before the Latin Gate. Being bound and brought to Rome from Ephesus by the order of Domitian, he was condemned by the Senate to be cast, near the said gate, into a vessel of boiling oil, from which he came out more healthy and vigorous than before.",
+   "mr:0506-ioannes-ante-portam-latinam": "At Rome, the feast of St. John before the Latin Gate. Being bound and brought to Rome from Ephesus by the order of Domitian, he was condemned by the Senate to be cast, near the said gate, into a vessel of boiling oil, from which he came out more healthy and vigorous than before.",
    "mr:0506-evodius": "At Antioch, St. Evodius, who, as the blessed Ignatius wrote to the people of Antioch, was consecrated first bishop of that city by the apostle St. Peter, and ended his life by a glorious martyrdom.",
    "mr:0506-lucius-cyrenaeus": "At Cyrene, St. Lucius, bishop, who is mentioned by St. Luke, in the Acts of the Apostles.",
    "mr:0506-heliodorus-et-venustus": "In Africa, the holy martyrs Heliodorus and Venustus, with seventy-five others.",
@@ -148,7 +148,7 @@
    "mr:0510-dioscorides-myrae": "At Smyrna, St. Dioscorides, martyr.",
    "mr:0510-nicolaus-albergati": "At Bologna, blessed Nicholas Albergati, a Carthusian monk, bishop of that city, and Cardinal of the holy Roman Church, celebrated for his holiness and Legations Apostolic. His body was buried at Florence, in the monastery of the Carthusians.",
    "mr:0510-cataldus-tarenti": "At Taranto, St. Cataldus, a bishop renowned for miracles.",
-   "mr:0510-nazarius-et-celsus": "At Milan, the finding of the bodies of the holy martyrs Nazarius and Celsus. The blessed bishop Ambrose found the body of St. Nazarius covered with blood still fresh, which he translated to the basilica of the Apostles, together with the body of the blessed boy Celsus, whom Nazarius had brought up, and whom Anolinus, in the persecution of Nero, had ordered to be struck with the sword on the 28th of July, the day when their martyrdom is commemorated.",
+   "mr:0510-inventio-nazarii-et-celsi": "At Milan, the finding of the bodies of the holy martyrs Nazarius and Celsus. The blessed bishop Ambrose found the body of St. Nazarius covered with blood still fresh, which he translated to the basilica of the Apostles, together with the body of the blessed boy Celsus, whom Nazarius had brought up, and whom Anolinus, in the persecution of Nero, had ordered to be struck with the sword on the 28th of July, the day when their martyrdom is commemorated.",
    "mr:0510-isidorus-agricola": "At Madrid, St. Isidore, a laborer. Being renowned for miracles, pope Gregory XV. placed him in the number of the Saints at the same time with St. Ignatius, St. Francis, St. Theresa, and St. Philip."
   },
   "conclusio": null
@@ -158,8 +158,8 @@
   "elogia": {
    "mr:0511-anthimus-romae": "At Rome, on the Salarian road, the birthday of blessed Anthimus, priest, who, after having distinguished himself by his virtues and preaching, was precipitated into the Tiber, in the persecution of Diocletian. He was rescued by an angel, and restored to his oratory. Being afterwards decapitated, he went victoriously to heaven.",
    "mr:0511-evellius": "The same day, St. Evelius, martyr, who belonged to the household of Nero. On seeing the martyrdom of St. Torpes, he believed in Christ, and for Him was beheaded.",
-   "mr:0511-maximus-et-socii": "Also, at Rome, the holy martyrs Maximus, Bassus, and Fabius, who were put to death on the Salarian way, in the time of Diocletian.",
-   "mr:0511-anastasius-et-socii": "At Camerino, the holy martyrs Anastasius and his companions, who were killed in the persecution of Decius, under the governor Antiochus.",
+   "mr:0511-maximus-bassus-et-fabius": "Also, at Rome, the holy martyrs Maximus, Bassus, and Fabius, who were put to death on the Salarian way, in the time of Diocletian.",
+   "mr:0511-anastasius-camerini-et-socii": "At Camerino, the holy martyrs Anastasius and his companions, who were killed in the persecution of Decius, under the governor Antiochus.",
    "mr:0511-sisinius-et-socii": "At Osimo, in the March of Ancona, the holy martyrs Sisinus, a deacon, Diocletius and Florentius, disciples of the priest St. Anthimus, who consummated their martyrdom under Diocletian by being overwhelmed with stones.",
    "mr:0511-gengulfus-varennarum": "At Varennes, St. Gangulpus, martyr.",
    "mr:0511-mamertus-viennae": "At Vienne, St. Mamertus, bishop, who, to avert an impending calamity, instituted in that city the three days’ Litanies immediately before the Ascension of our Lord. This rite was afterwards received and approved by the universal Church.",
